@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b617-77e0-93b0-e518b162cc66",
+  "number": 30,
+  "title": "Save valid snapshots through storage interface",
+  "kind": "task",
+  "description": "Implement src/persistence.ts: saveLobby(store: LocalStore, lobby: Lobby): void\nAcceptance: Encode before write; exactly one write on success; invalid snapshot causes no write; propagate storage errors.\nRun deno task test --filter=\"LAB-30:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:36.535Z",
+  "updatedAt": "2026-12-28T21:46:00.115Z",
+  "why": "Reusable deterministic multiplayer lobby; Save valid snapshots through storage interface",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

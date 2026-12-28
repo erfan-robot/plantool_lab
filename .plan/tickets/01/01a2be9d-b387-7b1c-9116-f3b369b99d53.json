@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b387-7b1c-9116-f3b369b99d53",
+  "number": 24,
+  "title": "Validate complete lobby referential integrity",
+  "kind": "task",
+  "description": "Implement src/lobby.ts: validateLobby(lobby: Lobby): boolean\nAcceptance: Check players, parties, queue entries reference matching party roster/region/rating, unique IDs, no overlapping queued/ready/active players, match rosters valid unique same region equal size, valid ready subset/status/winner and standing counts nonnegative integers summing to played; no orphan standing.\nRun deno task test --filter=\"LAB-24:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.879Z",
+  "updatedAt": "2026-12-28T21:45:59.693Z",
+  "why": "Reusable deterministic multiplayer lobby; Validate complete lobby referential integrity",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

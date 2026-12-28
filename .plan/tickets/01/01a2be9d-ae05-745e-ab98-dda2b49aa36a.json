@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-ae05-745e-ab98-dda2b49aa36a",
+  "number": 6,
+  "title": "Create a party",
+  "kind": "task",
+  "description": "Implement src/parties.ts: createParty(id: string, leader: string, players: readonly Player[]): Party\nAcceptance: Require valid party ID and existing leader; members initially exactly leader.\nRun deno task test --filter=\"LAB-6:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:34.469Z",
+  "updatedAt": "2026-12-28T21:45:58.304Z",
+  "why": "Reusable deterministic multiplayer lobby; Create a party",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

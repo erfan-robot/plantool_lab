@@ -1,0 +1,16 @@
+# Plantool Lab v1 – frozen comparison
+
+## Question
+Does the improved Plantool workflow deliver more correct software than upstream within the same resource allowance?
+
+Both arms start at exactly the same Git commit, including the same 31 original Plantool tickets, dependency graph, descriptions, immutable TypeScript APIs, deliberately incomplete bodies, and acceptance test suite. Each implements the same standalone multiplayer lobby library (players, parties, queueing, team matching, match lifecycle, standings and persistence). Both use Deno for the product; only the planning tool differs.
+
+- Original: upstream mmilad/plantool 0.1.3, a6bd5a7c725ff59e326faadb10dc6c69080b7303, Node 24.24.0.
+- Improved: erfan-robot/plantool, 4ac2ea89aabee55b75926a46009ba4ba6f8c1c71 (Draft PR #82, including Next Batch), Deno 2.9.10. This is the explicitly pinned experimental snapshot, not an assertion that the draft is on main.
+- Neither branch is merged into main or into another project.
+- Same model, reasoning effort, identical task prompt except branch/CLI selection; isolated fresh agent contexts and separate checkouts, no cross-arm source/history/log reads. Each round provides the same wall-time allowance, 6 minutes, excludes provisioning. Each may work serially on as many ready tickets as it can correctly validate (no arbitrary per-ticket cap). Original may batch normal CLI calls; improved may use its next batch API. Recheck readiness after completions.
+- Hourly paired rounds for 24 hours, with recorded actual start/end/attempt counts and missed rounds. Not continuous 24-hour inference. Stop working an arm when all tasks are verified; if both finish early, report completion elapsed time. Stop by deadline. No unilateral extra time for one arm; retry failed setup in next pair.
+- Use the normal Plantool CLI via benchmark/plan.py, never hand-edit planning records. Mark done only after acceptance, strict check, and regression checks. Capture claimed and released tickets. Only src/*.ts (excluding types.ts), Plantool status/notes plus per-round evidence may change in a worker branch. No edits to contracts, requirements or tests. No network dependencies, no production deployment.
+- Runner validation is independent of the worker: use frozen base tests (reject altered files), require typecheck, parse every named test result including multi-case variants; a ticket counts only if it is done, all of its tests pass, its dependencies are accepted and the diff meets requirements. A failed integration check is reported separately. Tests are public and fixed, not secret; they are necessary evidence, not proof of arbitrary correctness. Review for hard-coded test answers, mutation, scope and regressions.
+- Report cumulative verified completed tickets over time; false Done, regressions, typecheck/test failures, unfinished tickets, planning calls, measured CLI wall milliseconds and returned bytes, intervention/correction effort, elapsed worker time excluding setup, queue delay. Report completion time if both finish. No exact model tokens or inference time are inferred from bytes/wall time.
+- Tool choice, setup costs, duration and any deviations are recorded. One matched real-project experiment is informative, not proof of universal causal speedup. Architecture Generator and local SLM are excluded to isolate Plantool.

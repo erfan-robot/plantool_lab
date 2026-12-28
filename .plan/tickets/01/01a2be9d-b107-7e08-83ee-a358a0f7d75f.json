@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b107-7e08-83ee-a358a0f7d75f",
+  "number": 16,
+  "title": "Record ready confirmation",
+  "kind": "task",
+  "description": "Implement src/matches.ts: confirmReady(match: Match, playerId: string): Match\nAcceptance: Only ready match and member; idempotent on existing confirmation, preserve order, no mutation.\nRun deno task test --filter=\"LAB-16:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.239Z",
+  "updatedAt": "2026-12-28T21:45:59.112Z",
+  "why": "Reusable deterministic multiplayer lobby; Record ready confirmation",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

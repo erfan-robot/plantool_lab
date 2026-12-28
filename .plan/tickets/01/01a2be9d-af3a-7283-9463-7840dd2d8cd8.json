@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-af3a-7283-9463-7840dd2d8cd8",
+  "number": 10,
+  "title": "Create matchmaking queue entry",
+  "kind": "task",
+  "description": "Implement src/queue.ts: createEntry(party: Party, players: readonly Player[], joinedAt: number): QueueEntry\nAcceptance: Validate party membership and nonnegative safe integer timestamp; snapshot member order and rounded arithmetic mean rating; use common region.\nRun deno task test --filter=\"LAB-10:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:34.778Z",
+  "updatedAt": "2026-12-28T21:45:58.692Z",
+  "why": "Reusable deterministic multiplayer lobby; Create matchmaking queue entry",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

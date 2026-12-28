@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b06a-764d-b6f0-297325709152",
+  "number": 14,
+  "title": "Select two balanced whole-party teams",
+  "kind": "task",
+  "description": "Implement src/queue.ts: selectTeams(queue: readonly QueueEntry[], teamSize: number, maxGap: number): readonly [readonly QueueEntry[], readonly QueueEntry[]] | null\nAcceptance: Team size integer 1..4, maxGap nonnegative int. Choose first feasible pair by lexicographic indexes in input queue; no split parties, no overlapping players, same region, both exact teamSize. Team rating weighted average by players; absolute mean gap <= maxGap. Return null if infeasible.\nRun deno task test --filter=\"LAB-14:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.082Z",
+  "updatedAt": "2026-12-28T21:45:58.959Z",
+  "why": "Reusable deterministic multiplayer lobby; Select two balanced whole-party teams",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

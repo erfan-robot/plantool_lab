@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-ae9f-751b-a62d-f4995d09b875",
+  "number": 8,
+  "title": "Leave party and transfer leadership",
+  "kind": "task",
+  "description": "Implement src/parties.ts: leaveParty(party: Party, id: string): Party | null\nAcceptance: Require existing member; remove member immutably. Null if last; if leader leaves choose earliest remaining join-order member.\nRun deno task test --filter=\"LAB-8:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:34.623Z",
+  "updatedAt": "2026-12-28T21:45:58.492Z",
+  "why": "Reusable deterministic multiplayer lobby; Leave party and transfer leadership",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

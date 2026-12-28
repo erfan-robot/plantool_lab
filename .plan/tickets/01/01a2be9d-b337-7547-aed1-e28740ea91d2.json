@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b337-7547-aed1-e28740ea91d2",
+  "number": 23,
+  "title": "Create empty lobby state",
+  "kind": "task",
+  "description": "Implement src/lobby.ts: emptyLobby(): Lobby\nAcceptance: Return fresh empty arrays for each collection; no shared mutable state.\nRun deno task test --filter=\"LAB-23:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "high",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.798Z",
+  "updatedAt": "2026-12-28T21:45:59.623Z",
+  "why": "Reusable deterministic multiplayer lobby; Create empty lobby state",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-ae59-7490-9e7a-bbf41b49dd70",
+  "number": 7,
+  "title": "Join a party",
+  "kind": "task",
+  "description": "Implement src/parties.ts: joinParty(party: Party, id: string, players: readonly Player[]): Party\nAcceptance: Require existing player, no duplicate members, maximum 4 members, all same region as leader; preserve join order and original object.\nRun deno task test --filter=\"LAB-7:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:34.552Z",
+  "updatedAt": "2026-12-28T21:45:58.395Z",
+  "why": "Reusable deterministic multiplayer lobby; Join a party",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

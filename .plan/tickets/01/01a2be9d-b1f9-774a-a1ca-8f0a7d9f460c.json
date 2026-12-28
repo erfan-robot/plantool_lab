@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b1f9-774a-a1ca-8f0a7d9f460c",
+  "number": 19,
+  "title": "Cancel pending or active match",
+  "kind": "task",
+  "description": "Implement src/matches.ts: cancelMatch(match: Match): Match\nAcceptance: Only ready or active; cancelled, no winner; no mutation; finished/cancelled rejected.\nRun deno task test --filter=\"LAB-19:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.481Z",
+  "updatedAt": "2026-12-28T21:45:59.331Z",
+  "why": "Reusable deterministic multiplayer lobby; Cancel pending or active match",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-ad73-7f48-95d6-b2532862c417",
+  "number": 4,
+  "title": "Register a player",
+  "kind": "task",
+  "description": "Implement src/players.ts: addPlayer(players: readonly Player[], player: Player): readonly Player[]\nAcceptance: Reject invalid player or duplicate ID; return new list sorted lexicographically by ID (ASCII). No mutation.\nRun deno task test --filter=\"LAB-4:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:34.323Z",
+  "updatedAt": "2026-12-28T21:45:58.139Z",
+  "why": "Reusable deterministic multiplayer lobby; Register a player",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

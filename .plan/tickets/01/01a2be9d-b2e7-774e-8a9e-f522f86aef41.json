@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b2e7-774e-8a9e-f522f86aef41",
+  "number": 22,
+  "title": "Rank standings deterministically",
+  "kind": "task",
+  "description": "Implement src/standings.ts: rankStandings(standings: readonly Standing[]): readonly Standing[]\nAcceptance: Sort by wins*3+draws descending; wins descending; losses ascending; ASCII playerId ascending, no mutation.\nRun deno task test --filter=\"LAB-22:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.719Z",
+  "updatedAt": "2026-12-28T21:45:59.557Z",
+  "why": "Reusable deterministic multiplayer lobby; Rank standings deterministically",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

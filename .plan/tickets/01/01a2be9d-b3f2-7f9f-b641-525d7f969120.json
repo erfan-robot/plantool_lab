@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b3f2-7f9f-b641-525d7f969120",
+  "number": 25,
+  "title": "Queue a party in the lobby",
+  "kind": "task",
+  "description": "Implement src/lobby.ts: queueParty(lobby: Lobby, partyId: string, now: number): Lobby\nAcceptance: Require existing party and no member in ready/active match; use createEntry and enqueue; immutable state.\nRun deno task test --filter=\"LAB-25:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.986Z",
+  "updatedAt": "2026-12-28T21:45:59.767Z",
+  "why": "Reusable deterministic multiplayer lobby; Queue a party in the lobby",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

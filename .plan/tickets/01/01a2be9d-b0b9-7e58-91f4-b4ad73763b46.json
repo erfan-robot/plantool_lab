@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b0b9-7e58-91f4-b4ad73763b46",
+  "number": 15,
+  "title": "Create match from selected teams",
+  "kind": "task",
+  "description": "Implement src/matches.ts: createMatch(id: string, teams: readonly [readonly QueueEntry[], readonly QueueEntry[]]): Match\nAcceptance: Require valid ID, nonempty equal-sized teams <=4 players, common region, distinct players, preserve order, status ready, no confirmations.\nRun deno task test --filter=\"LAB-15:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:35.160Z",
+  "updatedAt": "2026-12-28T21:45:59.037Z",
+  "why": "Reusable deterministic multiplayer lobby; Create match from selected teams",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b54e-702f-b00a-4364320ae2f5",
+  "number": 28,
+  "title": "Encode validated lobby snapshot",
+  "kind": "task",
+  "description": "Implement src/persistence.ts: encodeLobby(lobby: Lobby): string\nAcceptance: Reject invalid lobby; deterministic canonical JSON with version 1 and keys version,lobby, fixed property ordering incl nested domain fields; equivalent object key insertion order yields identical output; preserve array order.\nRun deno task test --filter=\"LAB-28:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:36.334Z",
+  "updatedAt": "2026-12-28T21:45:59.973Z",
+  "why": "Reusable deterministic multiplayer lobby; Encode validated lobby snapshot",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

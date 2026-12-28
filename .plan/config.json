@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "projectId": "01a2be9c-85ef-76b5-845a-28964d1cd7f6",
+  "name": "Multiplayer Lobby Toolkit",
+  "key": "LAB",
+  "statuses": [
+    "todo",
+    "in_planning",
+    "in_progress",
+    "done",
+    "cancelled"
+  ],
+  "properties": {},
+  "createdAt": "2026-12-28T21:44:18.672Z"
+}

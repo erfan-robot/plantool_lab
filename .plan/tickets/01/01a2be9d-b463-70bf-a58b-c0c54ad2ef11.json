@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-b463-70bf-a58b-c0c54ad2ef11",
+  "number": 26,
+  "title": "Form match and atomically remove queue entries",
+  "kind": "task",
+  "description": "Implement src/lobby.ts: formMatch(lobby: Lobby, id: string, teamSize: number, maxGap: number): Lobby\nAcceptance: Reject duplicate match ID; use selectTeams/createMatch; if no match return unchanged value. Remove exactly selected parties; append new match; immutable.\nRun deno task test --filter=\"LAB-26:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:36.099Z",
+  "updatedAt": "2026-12-28T21:45:59.838Z",
+  "why": "Reusable deterministic multiplayer lobby; Form match and atomically remove queue entries",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

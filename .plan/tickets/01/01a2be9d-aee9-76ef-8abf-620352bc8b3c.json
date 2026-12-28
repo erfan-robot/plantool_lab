@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2be9d-aee9-76ef-8abf-620352bc8b3c",
+  "number": 9,
+  "title": "Validate party membership across lobby",
+  "kind": "task",
+  "description": "Implement src/parties.ts: validateParties(parties: readonly Party[], players: readonly Player[]): boolean\nAcceptance: Check valid unique party IDs, 1..4 members, leader in members, each member exists and occurs in at most one party, same region within party.\nRun deno task test --filter=\"LAB-9:\"; full regression at round end. Preserve the frozen tests and API.",
+  "status": "todo",
+  "priority": "normal",
+  "labels": [],
+  "properties": {},
+  "parentId": null,
+  "createdBy": "Lab",
+  "createdAt": "2026-12-28T21:45:34.697Z",
+  "updatedAt": "2026-12-28T21:45:58.581Z",
+  "why": "Reusable deterministic multiplayer lobby; Validate party membership across lobby",
+  "acceptance": [
+    {
+      "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
+      "met": false
+    }
+  ]
+}

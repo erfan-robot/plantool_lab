@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "original": {
+    "repo": "mmilad/plantool",
+    "revision": "a6bd5a7c725ff59e326faadb10dc6c69080b7303",
+    "runtime": "Node 24.24.0"
+  },
+  "improved": {
+    "repo": "erfan-robot/plantool",
+    "revision": "4ac2ea89aabee55b75926a46009ba4ba6f8c1c71",
+    "runtime": "Deno 2.9.10",
+    "note": "PR #82 exact draft head including next batch; no merge"
+  },
+  "tasks": [
+    {
+      "key": "LAB-1",
+      "module": "players",
+      "signature": "validId(id: string): boolean",
+      "title": "Validate stable lobby IDs",
+      "acceptance": "IDs: ASCII [a-z][a-z0-9_-]{0,31}; no coercion or trimming.",
+      "dependsOn": []
+    },
+    {
+      "key": "LAB-2",
+      "module": "players",
+      "signature": "normalizeName(name: string): string",
+      "title": "Normalize player display names",
+      "acceptance": "Trim and collapse whitespace runs to single space; reject empty or names longer than 24 Unicode code points with RangeError.",
+      "dependsOn": []
+    },
+    {
+      "key": "LAB-3",
+      "module": "players",
+      "signature": "validatePlayer(player: Player): boolean",
+      "title": "Validate immutable player records",
+      "acceptance": "Require valid ID, canonical normalized nonempty name, finite integer rating 0..3000, region eu/na/asia. Return false on invalid values.",
+      "dependsOn": [
+        "LAB-1",
+        "LAB-2"
+      ]
+    },
+    {
+      "key": "LAB-4",
+      "module": "players",
+      "signature": "addPlayer(players: readonly Player[], player: Player): readonly Player[]",
+      "title": "Register a player",
+      "acceptance": "Reject invalid player or duplicate ID; return new list sorted lexicographically by ID (ASCII). No mutation.",
+      "dependsOn": [
+        "LAB-3"
+      ]
+    },
+    {
+      "key": "LAB-5",
+      "module": "players",
+      "signature": "updateRating(players: readonly Player[], id: string, delta: number): readonly Player[]",
+      "title": "Adjust player rating",
+      "acceptance": "Require existing ID and safe integer delta; clamp rating to [0,3000]. Return new immutable-list result preserving order.",
+      "dependsOn": [
+        "LAB-4"
+      ]
+    },
+    {
+      "key": "LAB-6",
+      "module": "parties",
+      "signature": "createParty(id: string, leader: string, players: readonly Player[]): Party",
+      "title": "Create a party",
+      "acceptance": "Require valid party ID and existing leader; members initially exactly leader.",
+      "dependsOn": [
+        "LAB-1",
+        "LAB-3"
+      ]
+    },
+    {
+      "key": "LAB-7",
+      "module": "parties",
+      "signature": "joinParty(party: Party, id: string, players: readonly Player[]): Party",
+      "title": "Join a party",
+      "acceptance": "Require existing player, no duplicate members, maximum 4 members, all same region as leader; preserve join order and original object.",
+      "dependsOn": [
+        "LAB-6"
+      ]
+    },
+    {
+      "key": "LAB-8",
+      "module": "parties",
+      "signature": "leaveParty(party: Party, id: string): Party | null",
+      "title": "Leave party and transfer leadership",
+      "acceptance": "Require existing member; remove member immutably. Null if last; if leader leaves choose earliest remaining join-order member.",
+      "dependsOn": [
+        "LAB-7"
+      ]
+    },
+    {
+      "key": "LAB-9",
+      "module": "parties",
+      "signature": "validateParties(parties: readonly Party[], players: readonly Player[]): boolean",
+      "title": "Validate party membership across lobby",
+      "acceptance": "Check valid unique party IDs, 1..4 members, leader in members, each member exists and occurs in at most one party, same region within party.",
+      "dependsOn": [
+        "LAB-6",
+        "LAB-7",
+        "LAB-8"
+      ]
+    },
+    {
+      "key": "LAB-10",
+      "module": "queue",
+      "signature": "createEntry(party: Party, players: readonly Player[], joinedAt: number): QueueEntry",
+      "title": "Create matchmaking queue entry",
+      "acceptance": "Validate party membership and nonnegative safe integer timestamp; snapshot member order and rounded arithmetic mean rating; use common region.",
+      "dependsOn": [
+        "LAB-9"
+      ]
+    },
+    {
+      "key": "LAB-11",
+      "module": "queue",
+      "signature": "enqueue(queue: readonly QueueEntry[], entry: QueueEntry): readonly QueueEntry[]",
+      "title": "Enqueue a party",
+      "acceptance": "Reject duplicate party or overlapping player; order ascending joinedAt then ASCII partyId. No mutation.",
+      "dependsOn": [
+        "LAB-10"
+      ]
+    },
+    {
+      "key": "LAB-12",
+      "module": "queue",
+      "signature": "dequeue(queue: readonly QueueEntry[], partyId: string): readonly QueueEntry[]",
+      "title": "Cancel a queue entry",
+      "acceptance": "Remove matching party, unknown ID is no-op by value, preserve order and original list.",
+      "dependsOn": [
+        "LAB-11"
+      ]
+    },
+    {
+      "key": "LAB-13",
+      "module": "queue",
+      "signature": "eligible(queue: readonly QueueEntry[], region: Region, rating: number, maxGap: number): readonly QueueEntry[]",
+      "title": "Filter eligible queue entries",
+      "acceptance": "Require finite nonnegative integer maxGap and integer rating 0..3000; include same-region entries with inclusive absolute rating difference, preserve input order.",
+      "dependsOn": [
+        "LAB-10"
+      ]
+    },
+    {
+      "key": "LAB-14",
+      "module": "queue",
+      "signature": "selectTeams(queue: readonly QueueEntry[], teamSize: number, maxGap: number): readonly [readonly QueueEntry[], readonly QueueEntry[]] | null",
+      "title": "Select two balanced whole-party teams",
+      "acceptance": "Team size integer 1..4, maxGap nonnegative int. Choose first feasible pair by lexicographic indexes in input queue; no split parties, no overlapping players, same region, both exact teamSize. Team rating weighted average by players; absolute mean gap <= maxGap. Return null if infeasible.",
+      "dependsOn": [
+        "LAB-11",
+        "LAB-13"
+      ]
+    },
+    {
+      "key": "LAB-15",
+      "module": "matches",
+      "signature": "createMatch(id: string, teams: readonly [readonly QueueEntry[], readonly QueueEntry[]]): Match",
+      "title": "Create match from selected teams",
+      "acceptance": "Require valid ID, nonempty equal-sized teams <=4 players, common region, distinct players, preserve order, status ready, no confirmations.",
+      "dependsOn": [
+        "LAB-1",
+        "LAB-14"
+      ]
+    },
+    {
+      "key": "LAB-16",
+      "module": "matches",
+      "signature": "confirmReady(match: Match, playerId: string): Match",
+      "title": "Record ready confirmation",
+      "acceptance": "Only ready match and member; idempotent on existing confirmation, preserve order, no mutation.",
+      "dependsOn": [
+        "LAB-15"
+      ]
+    },
+    {
+      "key": "LAB-17",
+      "module": "matches",
+      "signature": "startMatch(match: Match): Match",
+      "title": "Start a fully confirmed match",
+      "acceptance": "Require ready status and every roster member confirmed; status becomes active, no mutation.",
+      "dependsOn": [
+        "LAB-16"
+      ]
+    },
+    {
+      "key": "LAB-18",
+      "module": "matches",
+      "signature": "finishMatch(match: Match, winner: \"A\" | \"B\" | \"draw\"): Match",
+      "title": "Finish a running match exactly once",
+      "acceptance": "Only active matches; require valid winner; return finished, set winner, preserve roster.",
+      "dependsOn": [
+        "LAB-17"
+      ]
+    },
+    {
+      "key": "LAB-19",
+      "module": "matches",
+      "signature": "cancelMatch(match: Match): Match",
+      "title": "Cancel pending or active match",
+      "acceptance": "Only ready or active; cancelled, no winner; no mutation; finished/cancelled rejected.",
+      "dependsOn": [
+        "LAB-15",
+        "LAB-18"
+      ]
+    },
+    {
+      "key": "LAB-20",
+      "module": "standings",
+      "signature": "emptyStanding(id: string): Standing",
+      "title": "Create zeroed standing",
+      "acceptance": "Require valid player ID, all counters start zero.",
+      "dependsOn": [
+        "LAB-1"
+      ]
+    },
+    {
+      "key": "LAB-21",
+      "module": "standings",
+      "signature": "applyResult(standings: readonly Standing[], match: Match): readonly Standing[]",
+      "title": "Apply finished match result",
+      "acceptance": "Require finished match and winner, unique valid participant IDs. Add missing standings, increment exactly one result per player, keep others unchanged, sort ID. No mutation; caller handles duplicate match IDs.",
+      "dependsOn": [
+        "LAB-18",
+        "LAB-20"
+      ]
+    },
+    {
+      "key": "LAB-22",
+      "module": "standings",
+      "signature": "rankStandings(standings: readonly Standing[]): readonly Standing[]",
+      "title": "Rank standings deterministically",
+      "acceptance": "Sort by wins*3+draws descending; wins descending; losses ascending; ASCII playerId ascending, no mutation.",
+      "dependsOn": [
+        "LAB-20",
+        "LAB-21"
+      ]
+    },
+    {
+      "key": "LAB-23",
+      "module": "lobby",
+      "signature": "emptyLobby(): Lobby",
+      "title": "Create empty lobby state",
+      "acceptance": "Return fresh empty arrays for each collection; no shared mutable state.",
+      "dependsOn": []
+    },
+    {
+      "key": "LAB-24",
+      "module": "lobby",
+      "signature": "validateLobby(lobby: Lobby): boolean",
+      "title": "Validate complete lobby referential integrity",
+      "acceptance": "Check players, parties, queue entries reference matching party roster/region/rating, unique IDs, no overlapping queued/ready/active players, match rosters valid unique same region equal size, valid ready subset/status/winner and standing counts nonnegative integers summing to played; no orphan standing.",
+      "dependsOn": [
+        "LAB-3",
+        "LAB-9",
+        "LAB-10",
+        "LAB-11",
+        "LAB-15",
+        "LAB-20",
+        "LAB-23"
+      ]
+    },
+    {
+      "key": "LAB-25",
+      "module": "lobby",
+      "signature": "queueParty(lobby: Lobby, partyId: string, now: number): Lobby",
+      "title": "Queue a party in the lobby",
+      "acceptance": "Require existing party and no member in ready/active match; use createEntry and enqueue; immutable state.",
+      "dependsOn": [
+        "LAB-10",
+        "LAB-11",
+        "LAB-24"
+      ]
+    },
+    {
+      "key": "LAB-26",
+      "module": "lobby",
+      "signature": "formMatch(lobby: Lobby, id: string, teamSize: number, maxGap: number): Lobby",
+      "title": "Form match and atomically remove queue entries",
+      "acceptance": "Reject duplicate match ID; use selectTeams/createMatch; if no match return unchanged value. Remove exactly selected parties; append new match; immutable.",
+      "dependsOn": [
+        "LAB-12",
+        "LAB-14",
+        "LAB-15",
+        "LAB-25"
+      ]
+    },
+    {
+      "key": "LAB-27",
+      "module": "lobby",
+      "signature": "completeMatch(lobby: Lobby, id: string, winner: \"A\" | \"B\" | \"draw\"): Lobby",
+      "title": "Finalize match and standings atomically",
+      "acceptance": "Require existing active match; finish and applyResult exactly once, preserve other matches, do not mutate lobby; reject repeat.",
+      "dependsOn": [
+        "LAB-18",
+        "LAB-21",
+        "LAB-24",
+        "LAB-26"
+      ]
+    },
+    {
+      "key": "LAB-28",
+      "module": "persistence",
+      "signature": "encodeLobby(lobby: Lobby): string",
+      "title": "Encode validated lobby snapshot",
+      "acceptance": "Reject invalid lobby; deterministic canonical JSON with version 1 and keys version,lobby, fixed property ordering incl nested domain fields; equivalent object key insertion order yields identical output; preserve array order.",
+      "dependsOn": [
+        "LAB-24"
+      ]
+    },
+    {
+      "key": "LAB-29",
+      "module": "persistence",
+      "signature": "decodeLobby(text: string): Lobby",
+      "title": "Decode and validate snapshot",
+      "acceptance": "Parse strict version 1 object, validate complete lobby shape and integrity; reject malformed/unknown version/invalid values; no partial state.",
+      "dependsOn": [
+        "LAB-28"
+      ]
+    },
+    {
+      "key": "LAB-30",
+      "module": "persistence",
+      "signature": "saveLobby(store: LocalStore, lobby: Lobby): void",
+      "title": "Save valid snapshots through storage interface",
+      "acceptance": "Encode before write; exactly one write on success; invalid snapshot causes no write; propagate storage errors.",
+      "dependsOn": [
+        "LAB-28"
+      ]
+    },
+    {
+      "key": "LAB-31",
+      "module": "persistence",
+      "signature": "loadLobby(store: LocalStore): Lobby",
+      "title": "Load snapshot or initialize new state",
+      "acceptance": "Read exactly once; null creates empty lobby; non-null decoded and invalid data rejected, no writes.",
+      "dependsOn": [
+        "LAB-29",
+        "LAB-30"
+      ]
+    }
+  ]
+}

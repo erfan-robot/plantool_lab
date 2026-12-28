@@ -1,0 +1,8 @@
+{
+  "nodeModulesDir": "none",
+  "compilerOptions": {"strict": true},
+  "tasks": {
+    "check": "deno check --no-npm --no-remote src/*.ts tests/*.ts",
+    "test": "deno test --no-npm --no-remote tests/"
+  }
+}
