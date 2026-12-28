@@ -5,19 +5,24 @@
   "title": "Adjust player rating",
   "kind": "task",
   "description": "Implement src/players.ts: updateRating(players: readonly Player[], id: string, delta: number): readonly Player[]\nAcceptance: Require existing ID and safe integer delta; clamp rating to [0,3000]. Return new immutable-list result preserving order.\nRun deno task test --filter=\"LAB-5:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:34.395Z",
-  "updatedAt": "2026-12-28T21:45:58.206Z",
+  "updatedAt": "2026-12-28T23:09:52.779Z",
   "why": "Reusable deterministic multiplayer lobby; Adjust player rating",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance, strict and prior tests passed"
+  },
+  "completedAt": "2026-12-28T23:09:52.779Z"
 }

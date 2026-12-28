@@ -5,19 +5,24 @@
   "title": "Load snapshot or initialize new state",
   "kind": "task",
   "description": "Implement src/persistence.ts: loadLobby(store: LocalStore): Lobby\nAcceptance: Read exactly once; null creates empty lobby; non-null decoded and invalid data rejected, no writes.\nRun deno task test --filter=\"LAB-31:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:36.628Z",
-  "updatedAt": "2026-12-28T21:46:00.187Z",
+  "updatedAt": "2026-12-28T23:11:51.569Z",
   "why": "Reusable deterministic multiplayer lobby; Load snapshot or initialize new state",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance, strict and prior tests passed"
+  },
+  "completedAt": "2026-12-28T23:11:51.569Z"
 }

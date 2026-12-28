@@ -5,19 +5,24 @@
   "title": "Validate immutable player records",
   "kind": "task",
   "description": "Implement src/players.ts: validatePlayer(player: Player): boolean\nAcceptance: Require valid ID, canonical normalized nonempty name, finite integer rating 0..3000, region eu/na/asia. Return false on invalid values.\nRun deno task test --filter=\"LAB-3:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:34.231Z",
-  "updatedAt": "2026-12-28T21:45:58.075Z",
+  "updatedAt": "2026-12-28T23:09:32.711Z",
   "why": "Reusable deterministic multiplayer lobby; Validate immutable player records",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance, strict and prior tests passed"
+  },
+  "completedAt": "2026-12-28T23:09:32.711Z"
 }

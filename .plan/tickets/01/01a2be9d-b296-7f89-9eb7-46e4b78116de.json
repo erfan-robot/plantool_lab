@@ -5,19 +5,24 @@
   "title": "Apply finished match result",
   "kind": "task",
   "description": "Implement src/standings.ts: applyResult(standings: readonly Standing[], match: Match): readonly Standing[]\nAcceptance: Require finished match and winner, unique valid participant IDs. Add missing standings, increment exactly one result per player, keep others unchanged, sort ID. No mutation; caller handles duplicate match IDs.\nRun deno task test --filter=\"LAB-21:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:35.638Z",
-  "updatedAt": "2026-12-28T21:45:59.482Z",
+  "updatedAt": "2026-12-28T23:11:51.142Z",
   "why": "Reusable deterministic multiplayer lobby; Apply finished match result",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance, strict and prior tests passed"
+  },
+  "completedAt": "2026-12-28T23:11:51.142Z"
 }

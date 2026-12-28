@@ -5,19 +5,24 @@
   "title": "Validate stable lobby IDs",
   "kind": "task",
   "description": "Implement src/players.ts: validId(id: string): boolean\nAcceptance: IDs: ASCII [a-z][a-z0-9_-]{0,31}; no coercion or trimming.\nRun deno task test --filter=\"LAB-1:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "high",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:34.016Z",
-  "updatedAt": "2026-12-28T21:45:57.913Z",
+  "updatedAt": "2026-12-28T23:09:19.807Z",
   "why": "Reusable deterministic multiplayer lobby; Validate stable lobby IDs",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance and strict check passed"
+  },
+  "completedAt": "2026-12-28T23:09:19.807Z"
 }

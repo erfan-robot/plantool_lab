@@ -5,19 +5,24 @@
   "title": "Cancel a queue entry",
   "kind": "task",
   "description": "Implement src/queue.ts: dequeue(queue: readonly QueueEntry[], partyId: string): readonly QueueEntry[]\nAcceptance: Remove matching party, unknown ID is no-op by value, preserve order and original list.\nRun deno task test --filter=\"LAB-12:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:34.932Z",
-  "updatedAt": "2026-12-28T21:45:58.825Z",
+  "updatedAt": "2026-12-28T23:10:42.663Z",
   "why": "Reusable deterministic multiplayer lobby; Cancel a queue entry",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance, strict and prior tests passed"
+  },
+  "completedAt": "2026-12-28T23:10:42.663Z"
 }

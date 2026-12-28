@@ -5,19 +5,24 @@
   "title": "Enqueue a party",
   "kind": "task",
   "description": "Implement src/queue.ts: enqueue(queue: readonly QueueEntry[], entry: QueueEntry): readonly QueueEntry[]\nAcceptance: Reject duplicate party or overlapping player; order ascending joinedAt then ASCII partyId. No mutation.\nRun deno task test --filter=\"LAB-11:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:34.854Z",
-  "updatedAt": "2026-12-28T21:45:58.755Z",
+  "updatedAt": "2026-12-28T23:10:29.298Z",
   "why": "Reusable deterministic multiplayer lobby; Enqueue a party",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Frozen acceptance, strict and prior tests passed"
+  },
+  "completedAt": "2026-12-28T23:10:29.298Z"
 }
