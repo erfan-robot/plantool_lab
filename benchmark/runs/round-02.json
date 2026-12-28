@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "round": 2,
+  "scheduledAt": "2026-12-28T23:00:00Z",
+  "setupReadyAt": "2026-12-28T23:08:58Z",
+  "baseline": "c03f2b44be7e784151406bf552530e2d91e77fc9",
+  "arm": "original",
+  "previousRemoteHead": "c03f2b44be7e784151406bf552530e2d91e77fc9",
+  "workerReportedStart": "2026-12-28T23:09:09Z",
+  "workerReportedEnd": "2026-12-28T23:12:03Z",
+  "workerWallSeconds": 174,
+  "budgetSeconds": 360,
+  "workerCommit": "952ec08063313ce359bf13cf7730ee64015f3eb0",
+  "workerTree": "b87b6b6c3edd4ae20162c5daca65f2813e87a2fc",
+  "workerFailedTests": 0,
+  "workerFailedTypechecks": 0,
+  "workerBlockers": [],
+  "planning": {
+    "calls": 141,
+    "totalMs": 13681.087,
+    "stdoutBytes": 114666,
+    "stderrBytes": 0,
+    "failedCalls": 0,
+    "byCommand": {
+      "next": 16,
+      "--help": 1,
+      "context": 31,
+      "claim": 31,
+      "ticket": 31,
+      "done": 31
+    }
+  },
+  "frozenScore": {
+    "schemaVersion": 1,
+    "checkExit": 0,
+    "testExit": 0,
+    "checkSeconds": 0.012,
+    "testSeconds": 0.264,
+    "testCasesPassed": 35,
+    "testCasesTotal": 35,
+    "passedTickets": [
+      "LAB-1",
+      "LAB-2",
+      "LAB-3",
+      "LAB-4",
+      "LAB-5",
+      "LAB-6",
+      "LAB-7",
+      "LAB-8",
+      "LAB-9",
+      "LAB-10",
+      "LAB-11",
+      "LAB-12",
+      "LAB-13",
+      "LAB-14",
+      "LAB-15",
+      "LAB-16",
+      "LAB-17",
+      "LAB-18",
+      "LAB-19",
+      "LAB-20",
+      "LAB-21",
+      "LAB-22",
+      "LAB-23",
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "accepted": [
+      "LAB-1",
+      "LAB-2",
+      "LAB-3",
+      "LAB-4",
+      "LAB-5",
+      "LAB-6",
+      "LAB-7",
+      "LAB-8",
+      "LAB-9",
+      "LAB-10",
+      "LAB-11",
+      "LAB-12",
+      "LAB-13",
+      "LAB-14",
+      "LAB-15",
+      "LAB-16",
+      "LAB-17",
+      "LAB-18",
+      "LAB-19",
+      "LAB-20",
+      "LAB-21",
+      "LAB-22",
+      "LAB-23",
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "falseDone": [],
+    "integrationPassed": true,
+    "testCaseOutcomes": {
+      "LAB-1": [
+        true
+      ],
+      "LAB-2": [
+        true
+      ],
+      "LAB-3": [
+        true
+      ],
+      "LAB-4": [
+        true
+      ],
+      "LAB-5": [
+        true
+      ],
+      "LAB-6": [
+        true
+      ],
+      "LAB-7": [
+        true
+      ],
+      "LAB-8": [
+        true
+      ],
+      "LAB-9": [
+        true
+      ],
+      "LAB-10": [
+        true
+      ],
+      "LAB-11": [
+        true
+      ],
+      "LAB-12": [
+        true
+      ],
+      "LAB-13": [
+        true
+      ],
+      "LAB-14": [
+        true,
+        true
+      ],
+      "LAB-15": [
+        true
+      ],
+      "LAB-16": [
+        true
+      ],
+      "LAB-17": [
+        true
+      ],
+      "LAB-18": [
+        true
+      ],
+      "LAB-19": [
+        true
+      ],
+      "LAB-20": [
+        true
+      ],
+      "LAB-21": [
+        true
+      ],
+      "LAB-22": [
+        true
+      ],
+      "LAB-23": [
+        true
+      ],
+      "LAB-24": [
+        true,
+        true
+      ],
+      "LAB-25": [
+        true
+      ],
+      "LAB-26": [
+        true
+      ],
+      "LAB-27": [
+        true
+      ],
+      "LAB-28": [
+        true,
+        true
+      ],
+      "LAB-29": [
+        true
+      ],
+      "LAB-30": [
+        true
+      ],
+      "LAB-31": [
+        true
+      ],
+      "INTEGRATION": [
+        true
+      ]
+    }
+  },
+  "review": {
+    "acceptedCount": 31,
+    "accepted": [
+      "LAB-1",
+      "LAB-2",
+      "LAB-3",
+      "LAB-4",
+      "LAB-5",
+      "LAB-6",
+      "LAB-7",
+      "LAB-8",
+      "LAB-9",
+      "LAB-10",
+      "LAB-11",
+      "LAB-12",
+      "LAB-13",
+      "LAB-14",
+      "LAB-15",
+      "LAB-16",
+      "LAB-17",
+      "LAB-18",
+      "LAB-19",
+      "LAB-20",
+      "LAB-21",
+      "LAB-22",
+      "LAB-23",
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "scope": "Fixed suite plus direct review of actual changes; comparable additional lifecycle-invariant probe, no change to frozen tests.",
+    "unconfirmedActiveMatchAccepted": false,
+    "invalidActiveSnapshotDecoded": false,
+    "reopened": [],
+    "directFindings": [],
+    "rootIntervention": "No source or status correction; no comparable defect found."
+  },
+  "integrationPassed": true,
+  "sourceReview": "No hardcoded test answer or mutation observed; not exhaustive production proof.",
+  "notes": "Round 1 excluded; actual setup duration not separately measured, queue/setup delay visible. Worker reports verified against persistent Git checkout and frozen score. No inference tokens estimated."
+}
