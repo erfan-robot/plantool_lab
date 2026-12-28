@@ -1,6 +1,11 @@
+import { validId } from "./players.ts";
 import type { Region, Player, Party, QueueEntry, Match, Standing, Lobby, LocalStore } from "./types.ts";
-export function createMatch(id: string, teams: readonly [readonly QueueEntry[], readonly QueueEntry[]]): Match { throw new Error("not implemented"); }
-export function confirmReady(match: Match, playerId: string): Match { throw new Error("not implemented"); }
-export function startMatch(match: Match): Match { throw new Error("not implemented"); }
-export function finishMatch(match: Match, winner: "A" | "B" | "draw"): Match { throw new Error("not implemented"); }
-export function cancelMatch(match: Match): Match { throw new Error("not implemented"); }
+export function createMatch(id: string, teams: readonly [readonly QueueEntry[], readonly QueueEntry[]]): Match { const [a,b]=teams;
+  const teamA=a.flatMap(q=>q.players), teamB=b.flatMap(q=>q.players);
+  const region=a[0]?.region;
+  if (!validId(id) || !region || !teamA.length || teamA.length !== teamB.length || teamA.length > 4 || new Set([...teamA,...teamB]).size !== teamA.length+teamB.length || [...a,...b].some(q=>q.region!==region)) throw new RangeError("Invalid teams");
+  return {id,teamA,teamB,region,status:"ready",ready:[]}; }
+export function confirmReady(match: Match, playerId: string): Match { if (match.status !== "ready" || ![...match.teamA,...match.teamB].includes(playerId)) throw new RangeError("Cannot confirm"); return match.ready.includes(playerId) ? match : {...match,ready:[...match.ready,playerId]}; }
+export function startMatch(match: Match): Match { if (match.status!=="ready" || ![...match.teamA,...match.teamB].every(p=>match.ready.includes(p))) throw new RangeError("Not fully ready"); return {...match,status:"active"}; }
+export function finishMatch(match: Match, winner: "A" | "B" | "draw"): Match { if (match.status!=="active" || !["A","B","draw"].includes(winner)) throw new RangeError("Cannot finish match"); return {...match,status:"finished",winner}; }
+export function cancelMatch(match: Match): Match { if (match.status!=="ready" && match.status!=="active") throw new RangeError("Cannot cancel match"); const {winner:_,...rest}=match; return {...rest,status:"cancelled"}; }

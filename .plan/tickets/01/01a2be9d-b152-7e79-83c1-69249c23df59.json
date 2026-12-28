@@ -5,19 +5,24 @@
   "title": "Start a fully confirmed match",
   "kind": "task",
   "description": "Implement src/matches.ts: startMatch(match: Match): Match\nAcceptance: Require ready status and every roster member confirmed; status becomes active, no mutation.\nRun deno task test --filter=\"LAB-17:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:35.313Z",
-  "updatedAt": "2026-12-28T21:45:59.197Z",
+  "updatedAt": "2026-12-28T23:11:01.158Z",
   "why": "Reusable deterministic multiplayer lobby; Start a fully confirmed match",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Strict typecheck and all completed ticket acceptance tests passed"
+  },
+  "completedAt": "2026-12-28T23:11:01.158Z"
 }

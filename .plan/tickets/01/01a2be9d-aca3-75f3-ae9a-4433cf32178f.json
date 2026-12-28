@@ -5,19 +5,24 @@
   "title": "Normalize player display names",
   "kind": "task",
   "description": "Implement src/players.ts: normalizeName(name: string): string\nAcceptance: Trim and collapse whitespace runs to single space; reject empty or names longer than 24 Unicode code points with RangeError.\nRun deno task test --filter=\"LAB-2:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "high",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:34.114Z",
-  "updatedAt": "2026-12-28T21:45:57.991Z",
+  "updatedAt": "2026-12-28T23:09:29.334Z",
   "why": "Reusable deterministic multiplayer lobby; Normalize player display names",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Strict typecheck and all completed ticket acceptance tests passed"
+  },
+  "completedAt": "2026-12-28T23:09:29.334Z"
 }

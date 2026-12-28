@@ -5,19 +5,24 @@
   "title": "Create zeroed standing",
   "kind": "task",
   "description": "Implement src/standings.ts: emptyStanding(id: string): Standing\nAcceptance: Require valid player ID, all counters start zero.\nRun deno task test --filter=\"LAB-20:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:35.567Z",
-  "updatedAt": "2026-12-28T21:45:59.409Z",
+  "updatedAt": "2026-12-28T23:09:36.582Z",
   "why": "Reusable deterministic multiplayer lobby; Create zeroed standing",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": false
+      "met": true
     }
-  ]
+  ],
+  "assignee": null,
+  "outcome": {
+    "summary": "Strict typecheck and all completed ticket acceptance tests passed"
+  },
+  "completedAt": "2026-12-28T23:09:36.582Z"
 }
