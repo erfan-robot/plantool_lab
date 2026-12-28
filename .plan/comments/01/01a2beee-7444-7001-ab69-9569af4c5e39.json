@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2beee-7444-7001-ab69-9569af4c5e39",
+  "ticketId": "01a2be9d-b5ac-75b5-be82-d6a4906fc00c",
+  "body": "Independent review: decodeLobby currently accepts the same invalid active match snapshot. Resolve LAB-24 and verify decode rejects the invalid snapshot. No worker code was changed by review.",
+  "author": "Lab",
+  "createdAt": "2026-12-28T23:13:48.100Z"
+}

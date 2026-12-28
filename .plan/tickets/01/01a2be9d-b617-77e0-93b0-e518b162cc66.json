@@ -5,14 +5,14 @@
   "title": "Save valid snapshots through storage interface",
   "kind": "task",
   "description": "Implement src/persistence.ts: saveLobby(store: LocalStore, lobby: Lobby): void\nAcceptance: Encode before write; exactly one write on success; invalid snapshot causes no write; propagate storage errors.\nRun deno task test --filter=\"LAB-30:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "done",
+  "status": "todo",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:36.535Z",
-  "updatedAt": "2026-12-28T23:11:13.254Z",
+  "updatedAt": "2026-12-28T23:13:47.597Z",
   "why": "Reusable deterministic multiplayer lobby; Save valid snapshots through storage interface",
   "acceptance": [
     {
@@ -23,6 +23,5 @@
   "assignee": null,
   "outcome": {
     "summary": "Strict typecheck and all completed ticket acceptance tests passed"
-  },
-  "completedAt": "2026-12-28T23:11:13.254Z"
+  }
 }

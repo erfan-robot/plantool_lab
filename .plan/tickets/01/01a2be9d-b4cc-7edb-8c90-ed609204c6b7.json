@@ -5,14 +5,14 @@
   "title": "Finalize match and standings atomically",
   "kind": "task",
   "description": "Implement src/lobby.ts: completeMatch(lobby: Lobby, id: string, winner: \"A\" | \"B\" | \"draw\"): Lobby\nAcceptance: Require existing active match; finish and applyResult exactly once, preserve other matches, do not mutate lobby; reject repeat.\nRun deno task test --filter=\"LAB-27:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "done",
+  "status": "todo",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:36.203Z",
-  "updatedAt": "2026-12-28T23:11:29.957Z",
+  "updatedAt": "2026-12-28T23:13:47.277Z",
   "why": "Reusable deterministic multiplayer lobby; Finalize match and standings atomically",
   "acceptance": [
     {
@@ -23,6 +23,5 @@
   "assignee": null,
   "outcome": {
     "summary": "Strict typecheck and all completed ticket acceptance tests passed, including integration"
-  },
-  "completedAt": "2026-12-28T23:11:29.957Z"
+  }
 }

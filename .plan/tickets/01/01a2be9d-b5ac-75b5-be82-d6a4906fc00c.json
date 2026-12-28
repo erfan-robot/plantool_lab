@@ -5,24 +5,23 @@
   "title": "Decode and validate snapshot",
   "kind": "task",
   "description": "Implement src/persistence.ts: decodeLobby(text: string): Lobby\nAcceptance: Parse strict version 1 object, validate complete lobby shape and integrity; reject malformed/unknown version/invalid values; no partial state.\nRun deno task test --filter=\"LAB-29:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "done",
+  "status": "todo",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:36.428Z",
-  "updatedAt": "2026-12-28T23:11:13.034Z",
+  "updatedAt": "2026-12-28T23:13:47.917Z",
   "why": "Reusable deterministic multiplayer lobby; Decode and validate snapshot",
   "acceptance": [
     {
       "text": "Implement the declared signature and satisfy the frozen acceptance test. Preserve immutable inputs and specified error behavior.",
-      "met": true
+      "met": false
     }
   ],
   "assignee": null,
   "outcome": {
     "summary": "Strict typecheck and all completed ticket acceptance tests passed"
-  },
-  "completedAt": "2026-12-28T23:11:13.034Z"
+  }
 }
