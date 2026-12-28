@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "round": 1,
+  "scheduledAt": "2026-12-28T22:00:00Z",
+  "baseline": "c03f2b44be7e784151406bf552530e2d91e77fc9",
+  "status": "invalid-environment-loss",
+  "original": {
+    "workerReportedStart": "2026-12-28T22:09:43Z",
+    "workerReportedCompletion": "2026-12-28T22:12:11Z",
+    "reportedSeconds": 148,
+    "reportedDone": 31,
+    "reportedTestsPassed": 35,
+    "reportedLocalCommit": "b67dc4a1413b63b67142e96300bda08192fe017e",
+    "independentlyVerified": false
+  },
+  "improved": {
+    "workerReportedStart": "2026-12-28T22:09:50Z",
+    "workerReportedLastVerified": "2026-12-28T22:12:07Z",
+    "reportedElapsedSeconds": 137,
+    "reportedDone": 29,
+    "reportedTestsPassed": 32,
+    "reportedLocalCommit": "ac71459",
+    "reportedIncomplete": [
+      "LAB-22",
+      "LAB-27"
+    ],
+    "independentlyVerified": false
+  },
+  "bothRemoteBranchesUnchanged": true,
+  "cliMetricsAvailable": false,
+  "reason": "Executor disconnected; reconnect at 22:13:49 found both /tmp checkouts absent; cannot independently validate or publish code. Excluded from comparison.",
+  "next": "Retry matched pair from unchanged base using persistent workspace checkouts, separate homes/caches/log paths."
+}
