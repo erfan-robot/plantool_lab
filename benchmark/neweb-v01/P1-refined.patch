@@ -1,0 +1,1035 @@
+diff --git a/.plan/comments/01/01a2c3a3-ae88-7d66-b162-fb42d9b0a12d.json b/.plan/comments/01/01a2c3a3-ae88-7d66-b162-fb42d9b0a12d.json
+new file mode 100644
+index 0000000..5de402b
+--- /dev/null
++++ b/.plan/comments/01/01a2c3a3-ae88-7d66-b162-fb42d9b0a12d.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-ae88-7d66-b162-fb42d9b0a12d",
++  "ticketId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "body": "v0.1 Revision 2 brief (2026-12-29) supplies the concrete use case the earlier parking note asked for: a Babylon.js/Havok 3D workbench. Moved to todo because children of an in_planning parent never appear in plan next. Product gates come from the brief, not from the ticket count. Godot feature parity, networking, extra render backends stay out of scope.",
++  "author": "planner",
++  "createdAt": "2026-12-29T21:10:13.896Z"
++}
+diff --git a/.plan/comments/01/01a2c3a3-b43c-78db-89c0-21f8ea461f26.json b/.plan/comments/01/01a2c3a3-b43c-78db-89c0-21f8ea461f26.json
+new file mode 100644
+index 0000000..e865d37
+--- /dev/null
++++ b/.plan/comments/01/01a2c3a3-b43c-78db-89c0-21f8ea461f26.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b43c-78db-89c0-21f8ea461f26",
++  "ticketId": "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
++  "body": "NEWEB-12 already delivered a runtime start and tests. First verify existing evidence, then implement only the gap. Dated baseline: smoke green with --no-check, 402 strict diagnostics in the original runtime.",
++  "author": "planner",
++  "createdAt": "2026-12-29T21:10:15.356Z"
++}
+diff --git a/.plan/comments/01/01a2c3a3-b892-74a3-860d-5e8a74b7b5a1.json b/.plan/comments/01/01a2c3a3-b892-74a3-860d-5e8a74b7b5a1.json
+new file mode 100644
+index 0000000..0d97549
+--- /dev/null
++++ b/.plan/comments/01/01a2c3a3-b892-74a3-860d-5e8a74b7b5a1.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b892-74a3-860d-5e8a74b7b5a1",
++  "ticketId": "01a2bfa3-5fad-762a-9043-257eed0b1aa5",
++  "body": "Scope for v0.1: one tested target, provisionally linux x86_64. The existing Windows criterion stays: no Windows support claim without a real Windows run.",
++  "author": "planner",
++  "createdAt": "2026-12-29T21:10:16.466Z"
++}
+diff --git a/.plan/comments/01/01a2c3a3-b8f7-7998-b629-33ee30504996.json b/.plan/comments/01/01a2c3a3-b8f7-7998-b629-33ee30504996.json
+new file mode 100644
+index 0000000..9f844da
+--- /dev/null
++++ b/.plan/comments/01/01a2c3a3-b8f7-7998-b629-33ee30504996.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b8f7-7998-b629-33ee30504996",
++  "ticketId": "01a2bf99-b6e7-76f8-b7a3-4c2fa02d86b7",
++  "body": "The workbench is NEWEB-20. This ticket only restores a reproducible editor build. Inherited dependency on NEWEB-10 is on the critical path.",
++  "author": "planner",
++  "createdAt": "2026-12-29T21:10:16.567Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-af04-74e9-8aa2-a5340d2c8afd.json b/.plan/relationships/01/01a2c3a3-af04-74e9-8aa2-a5340d2c8afd.json
+new file mode 100644
+index 0000000..ff6bd26
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-af04-74e9-8aa2-a5340d2c8afd.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-af04-74e9-8aa2-a5340d2c8afd",
++  "sourceId": "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
++  "targetId": "01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.020Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-af86-7e5e-8325-69f3b6f798d5.json b/.plan/relationships/01/01a2c3a3-af86-7e5e-8325-69f3b6f798d5.json
+new file mode 100644
+index 0000000..24f61bc
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-af86-7e5e-8325-69f3b6f798d5.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-af86-7e5e-8325-69f3b6f798d5",
++  "sourceId": "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
++  "targetId": "01a2c3a3-af80-73dc-bb38-266dc7d5a368",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.150Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-afff-7d52-8be2-13fd95b27323.json b/.plan/relationships/01/01a2c3a3-afff-7d52-8be2-13fd95b27323.json
+new file mode 100644
+index 0000000..f2c3481
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-afff-7d52-8be2-13fd95b27323.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-afff-7d52-8be2-13fd95b27323",
++  "sourceId": "01a2bf9e-f088-79b3-957e-bb4c5d3bb61f",
++  "targetId": "01a2c3a3-aff8-75a6-b033-daef33dc185c",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.271Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b005-7b7c-914d-d93dc7a7eb97.json b/.plan/relationships/01/01a2c3a3-b005-7b7c-914d-d93dc7a7eb97.json
+new file mode 100644
+index 0000000..37723e6
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b005-7b7c-914d-d93dc7a7eb97.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b005-7b7c-914d-d93dc7a7eb97",
++  "sourceId": "01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b",
++  "targetId": "01a2c3a3-aff8-75a6-b033-daef33dc185c",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.277Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b085-7982-b1be-4c7986ed3e0a.json b/.plan/relationships/01/01a2c3a3-b085-7982-b1be-4c7986ed3e0a.json
+new file mode 100644
+index 0000000..8347b83
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b085-7982-b1be-4c7986ed3e0a.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b085-7982-b1be-4c7986ed3e0a",
++  "sourceId": "01a2c3a3-af80-73dc-bb38-266dc7d5a368",
++  "targetId": "01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.406Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b08b-740f-a1ba-55411966d1fc.json b/.plan/relationships/01/01a2c3a3-b08b-740f-a1ba-55411966d1fc.json
+new file mode 100644
+index 0000000..7a3cffc
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b08b-740f-a1ba-55411966d1fc.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b08b-740f-a1ba-55411966d1fc",
++  "sourceId": "01a2c3a3-aff8-75a6-b033-daef33dc185c",
++  "targetId": "01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.412Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b10d-7915-a0b7-b3fe24a11044.json b/.plan/relationships/01/01a2c3a3-b10d-7915-a0b7-b3fe24a11044.json
+new file mode 100644
+index 0000000..cc3fe9a
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b10d-7915-a0b7-b3fe24a11044.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b10d-7915-a0b7-b3fe24a11044",
++  "sourceId": "01a2c3a3-af80-73dc-bb38-266dc7d5a368",
++  "targetId": "01a2c3a3-b106-7cba-b56c-fae613f68964",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.541Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b111-7384-8ac6-1cd57bc18968.json b/.plan/relationships/01/01a2c3a3-b111-7384-8ac6-1cd57bc18968.json
+new file mode 100644
+index 0000000..af09147
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b111-7384-8ac6-1cd57bc18968.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b111-7384-8ac6-1cd57bc18968",
++  "sourceId": "01a2c3a3-aff8-75a6-b033-daef33dc185c",
++  "targetId": "01a2c3a3-b106-7cba-b56c-fae613f68964",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.545Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b198-7310-becd-2bd18a924a61.json b/.plan/relationships/01/01a2c3a3-b198-7310-becd-2bd18a924a61.json
+new file mode 100644
+index 0000000..4c3084e
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b198-7310-becd-2bd18a924a61.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b198-7310-becd-2bd18a924a61",
++  "sourceId": "01a2bf99-b68c-7aaa-ae3d-1bbefc49d695",
++  "targetId": "01a2c3a3-b190-7b26-a56c-51a584f34548",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.680Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b19d-761c-a5fa-190e528c7dc0.json b/.plan/relationships/01/01a2c3a3-b19d-761c-a5fa-190e528c7dc0.json
+new file mode 100644
+index 0000000..5fc1c6a
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b19d-761c-a5fa-190e528c7dc0.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b19d-761c-a5fa-190e528c7dc0",
++  "sourceId": "01a2bf9e-f088-79b3-957e-bb4c5d3bb61f",
++  "targetId": "01a2c3a3-b190-7b26-a56c-51a584f34548",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.685Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b221-76af-ad5d-191e80f03c8e.json b/.plan/relationships/01/01a2c3a3-b221-76af-ad5d-191e80f03c8e.json
+new file mode 100644
+index 0000000..39737f8
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b221-76af-ad5d-191e80f03c8e.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b221-76af-ad5d-191e80f03c8e",
++  "sourceId": "01a2bf9e-f088-79b3-957e-bb4c5d3bb61f",
++  "targetId": "01a2c3a3-b219-7672-b0d2-ac6a7c44086f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.817Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b226-7568-88f8-1ab4ecc3ee81.json b/.plan/relationships/01/01a2c3a3-b226-7568-88f8-1ab4ecc3ee81.json
+new file mode 100644
+index 0000000..b5b9245
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b226-7568-88f8-1ab4ecc3ee81.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b226-7568-88f8-1ab4ecc3ee81",
++  "sourceId": "01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b",
++  "targetId": "01a2c3a3-b219-7672-b0d2-ac6a7c44086f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.822Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b2b0-7dea-a434-5210c9514e87.json b/.plan/relationships/01/01a2c3a3-b2b0-7dea-a434-5210c9514e87.json
+new file mode 100644
+index 0000000..86e9bd0
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b2b0-7dea-a434-5210c9514e87.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b2b0-7dea-a434-5210c9514e87",
++  "sourceId": "01a2bf99-b6e7-76f8-b7a3-4c2fa02d86b7",
++  "targetId": "01a2c3a3-b2a7-782f-88c8-8ee62e9392de",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.960Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b2bf-7f40-950a-02ca02527eff.json b/.plan/relationships/01/01a2c3a3-b2bf-7f40-950a-02ca02527eff.json
+new file mode 100644
+index 0000000..24ad1be
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b2bf-7f40-950a-02ca02527eff.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b2bf-7f40-950a-02ca02527eff",
++  "sourceId": "01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d",
++  "targetId": "01a2c3a3-b2a7-782f-88c8-8ee62e9392de",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.976Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b2c5-7eef-a06d-b2a611a7b6a7.json b/.plan/relationships/01/01a2c3a3-b2c5-7eef-a06d-b2a611a7b6a7.json
+new file mode 100644
+index 0000000..dfe7c4e
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b2c5-7eef-a06d-b2a611a7b6a7.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b2c5-7eef-a06d-b2a611a7b6a7",
++  "sourceId": "01a2c3a3-b106-7cba-b56c-fae613f68964",
++  "targetId": "01a2c3a3-b2a7-782f-88c8-8ee62e9392de",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.981Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b2cc-7322-962d-0fbb6fecb7cb.json b/.plan/relationships/01/01a2c3a3-b2cc-7322-962d-0fbb6fecb7cb.json
+new file mode 100644
+index 0000000..071e5e1
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b2cc-7322-962d-0fbb6fecb7cb.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b2cc-7322-962d-0fbb6fecb7cb",
++  "sourceId": "01a2c3a3-b219-7672-b0d2-ac6a7c44086f",
++  "targetId": "01a2c3a3-b2a7-782f-88c8-8ee62e9392de",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:14.988Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b34e-75f6-8d1c-aef6a6c40566.json b/.plan/relationships/01/01a2c3a3-b34e-75f6-8d1c-aef6a6c40566.json
+new file mode 100644
+index 0000000..910e585
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b34e-75f6-8d1c-aef6a6c40566.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b34e-75f6-8d1c-aef6a6c40566",
++  "sourceId": "01a2bfa0-b1a5-7997-b6b9-f1869945bfb1",
++  "targetId": "01a2c3a3-b345-77cb-b84e-a8b9ac104e3f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:15.118Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b356-799e-bd66-b9d2bb666ba3.json b/.plan/relationships/01/01a2c3a3-b356-799e-bd66-b9d2bb666ba3.json
+new file mode 100644
+index 0000000..a90a779
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b356-799e-bd66-b9d2bb666ba3.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b356-799e-bd66-b9d2bb666ba3",
++  "sourceId": "01a2bfa3-5fad-762a-9043-257eed0b1aa5",
++  "targetId": "01a2c3a3-b345-77cb-b84e-a8b9ac104e3f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:15.126Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b35c-76fe-881d-7dbe456b7989.json b/.plan/relationships/01/01a2c3a3-b35c-76fe-881d-7dbe456b7989.json
+new file mode 100644
+index 0000000..3095e5a
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b35c-76fe-881d-7dbe456b7989.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b35c-76fe-881d-7dbe456b7989",
++  "sourceId": "01a2c3a3-b190-7b26-a56c-51a584f34548",
++  "targetId": "01a2c3a3-b345-77cb-b84e-a8b9ac104e3f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:15.132Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b362-7378-ae91-2f8ab024b44b.json b/.plan/relationships/01/01a2c3a3-b362-7378-ae91-2f8ab024b44b.json
+new file mode 100644
+index 0000000..f270d4e
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b362-7378-ae91-2f8ab024b44b.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b362-7378-ae91-2f8ab024b44b",
++  "sourceId": "01a2c3a3-b2a7-782f-88c8-8ee62e9392de",
++  "targetId": "01a2c3a3-b345-77cb-b84e-a8b9ac104e3f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:15.138Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b757-711b-8eb7-b967b73f07b3.json b/.plan/relationships/01/01a2c3a3-b757-711b-8eb7-b967b73f07b3.json
+new file mode 100644
+index 0000000..7e0a940
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b757-711b-8eb7-b967b73f07b3.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b757-711b-8eb7-b967b73f07b3",
++  "sourceId": "01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d",
++  "targetId": "01a2bfa3-5fad-762a-9043-257eed0b1aa5",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:16.151Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b7c5-7c11-a23a-ac45d6de1a2c.json b/.plan/relationships/01/01a2c3a3-b7c5-7c11-a23a-ac45d6de1a2c.json
+new file mode 100644
+index 0000000..47c47e6
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b7c5-7c11-a23a-ac45d6de1a2c.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b7c5-7c11-a23a-ac45d6de1a2c",
++  "sourceId": "01a2c3a3-b106-7cba-b56c-fae613f68964",
++  "targetId": "01a2bfa3-5fad-762a-9043-257eed0b1aa5",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:16.261Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b830-763c-b570-441f72ce07d8.json b/.plan/relationships/01/01a2c3a3-b830-763c-b570-441f72ce07d8.json
+new file mode 100644
+index 0000000..da35b14
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b830-763c-b570-441f72ce07d8.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b830-763c-b570-441f72ce07d8",
++  "sourceId": "01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b",
++  "targetId": "01a2bf9e-f088-79b3-957e-bb4c5d3bb61f",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:16.368Z"
++}
+diff --git a/.plan/relationships/01/01a2c3a3-b980-721c-8262-464919265e2b.json b/.plan/relationships/01/01a2c3a3-b980-721c-8262-464919265e2b.json
+new file mode 100644
+index 0000000..6d52dd5
+--- /dev/null
++++ b/.plan/relationships/01/01a2c3a3-b980-721c-8262-464919265e2b.json
+@@ -0,0 +1,8 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b980-721c-8262-464919265e2b",
++  "sourceId": "01a2c3a3-b968-73ba-91a4-69ce3d99850f",
++  "targetId": "01a2bfa3-5fad-762a-9043-257eed0b1aa5",
++  "type": "blocks",
++  "createdAt": "2026-12-29T21:10:16.704Z"
++}
+diff --git a/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json b/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json
+index 0f24e79..0ef206e 100644
+--- a/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json
++++ b/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json
+@@ -5,7 +5,7 @@
+   "title": "Recover a schema-driven resource and tool framework",
+   "kind": "feature",
+   "description": "Owner intent: Godot-inspired editable resources with fixed schemas. Developers can build their own tools, inject typed resources in program code, and let the framework manage distribution and updates. Prefer language-neutral data and a versioned protocol, with TypeScript/Deno as the initial implementation. Recover the minimal runtime first; prove resource behavior before expanding the editor or additional language adapters.",
+-  "status": "in_planning",
++  "status": "todo",
+   "priority": "high",
+   "labels": [],
+   "properties": {},
+@@ -31,5 +31,5 @@
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:20:51.394Z",
+-  "updatedAt": "2026-12-29T02:50:53.289Z"
++  "updatedAt": "2026-12-29T21:10:13.770Z"
+ }
+diff --git a/.plan/tickets/01/01a2bf99-b5f4-7a24-ba7f-a2bbada5e038.json b/.plan/tickets/01/01a2bf99-b5f4-7a24-ba7f-a2bbada5e038.json
+index 402dbcd..5c59b43 100644
+--- a/.plan/tickets/01/01a2bf99-b5f4-7a24-ba7f-a2bbada5e038.json
++++ b/.plan/tickets/01/01a2bf99-b5f4-7a24-ba7f-a2bbada5e038.json
+@@ -26,10 +26,14 @@
+     {
+       "text": "Independent regression test runs under restricted permissions",
+       "met": false
++    },
++    {
++      "text": "The active v0.1 release path is listed and type-checks strictly, legacy diagnostics outside it are counted separately",
++      "met": false
+     }
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:20:51.572Z",
+-  "updatedAt": "2026-12-29T02:22:17.207Z",
++  "updatedAt": "2026-12-29T21:10:15.252Z",
+   "why": "A minimal verified runtime establishes whether the original architecture still works."
+ }
+diff --git a/.plan/tickets/01/01a2bf99-b63e-71ba-a629-4271ed2096ec.json b/.plan/tickets/01/01a2bf99-b63e-71ba-a629-4271ed2096ec.json
+index 66199ba..8e64d84 100644
+--- a/.plan/tickets/01/01a2bf99-b63e-71ba-a629-4271ed2096ec.json
++++ b/.plan/tickets/01/01a2bf99-b63e-71ba-a629-4271ed2096ec.json
+@@ -22,10 +22,14 @@
+     {
+       "text": "Invalid scene or component paths fail explicitly without partial resource leakage",
+       "met": false
++    },
++    {
++      "text": "Stopping a scene disposes bindings, listeners and workers, and a second start behaves like the first",
++      "met": false
+     }
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:20:51.646Z",
+-  "updatedAt": "2026-12-29T02:22:17.299Z",
++  "updatedAt": "2026-12-29T21:10:15.460Z",
+   "why": "Reliable composition requires independent instances and predictable scoped state."
+ }
+diff --git a/.plan/tickets/01/01a2bf9e-f088-79b3-957e-bb4c5d3bb61f.json b/.plan/tickets/01/01a2bf9e-f088-79b3-957e-bb4c5d3bb61f.json
+index 12b766d..217c0d1 100644
+--- a/.plan/tickets/01/01a2bf9e-f088-79b3-957e-bb4c5d3bb61f.json
++++ b/.plan/tickets/01/01a2bf9e-f088-79b3-957e-bb4c5d3bb61f.json
+@@ -31,9 +31,13 @@
+     {
+       "text": "Transport/data format and limitations documented so a future non-TypeScript adapter can be evaluated",
+       "met": false
++    },
++    {
++      "text": "Resources are addressed by stable ID through typed handles, and a disposed handle fails explicitly",
++      "met": false
+     }
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:26:34.248Z",
+-  "updatedAt": "2026-12-29T02:26:34.248Z"
++  "updatedAt": "2026-12-29T21:10:15.561Z"
+ }
+diff --git a/.plan/tickets/01/01a2bfa0-b1a5-7997-b6b9-f1869945bfb1.json b/.plan/tickets/01/01a2bfa0-b1a5-7997-b6b9-f1869945bfb1.json
+index 856056b..5067398 100644
+--- a/.plan/tickets/01/01a2bfa0-b1a5-7997-b6b9-f1869945bfb1.json
++++ b/.plan/tickets/01/01a2bfa0-b1a5-7997-b6b9-f1869945bfb1.json
+@@ -31,9 +31,13 @@
+     {
+       "text": "Editing/loading a code resource does not execute it, generator execution is explicit and bounded",
+       "met": false
++    },
++    {
++      "text": "A changed code resource changes the generator output deterministically and the source is never executed by load or edit",
++      "met": false
+     }
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:28:29.221Z",
+-  "updatedAt": "2026-12-29T02:28:29.221Z"
++  "updatedAt": "2026-12-29T21:10:15.671Z"
+ }
+diff --git a/.plan/tickets/01/01a2bfa3-5fad-762a-9043-257eed0b1aa5.json b/.plan/tickets/01/01a2bfa3-5fad-762a-9043-257eed0b1aa5.json
+index 4f7ecda..b96fa3f 100644
+--- a/.plan/tickets/01/01a2bfa3-5fad-762a-9043-257eed0b1aa5.json
++++ b/.plan/tickets/01/01a2bfa3-5fad-762a-9043-257eed0b1aa5.json
+@@ -51,9 +51,21 @@
+     {
+       "text": "it can run headlessly without the editor, and the exported application/runtime does not import it. A separate repository is optional and not assumed.",
+       "met": false
++    },
++    {
++      "text": "Export of the accepted ground and cube snapshot yields a static client plus compiled Deno host that shows the same scene and runs the drop simulation",
++      "met": false
++    },
++    {
++      "text": "Exporter output contains no editor, plantool or architecture generator modules, checked on the module list",
++      "met": false
++    },
++    {
++      "text": "Changing the snapshot or source resource observably changes the output",
++      "met": false
+     }
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:31:24.845Z",
+-  "updatedAt": "2026-12-29T02:42:10.077Z"
++  "updatedAt": "2026-12-29T21:10:16.040Z"
+ }
+diff --git a/.plan/tickets/01/01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b.json b/.plan/tickets/01/01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b.json
+new file mode 100644
+index 0000000..9348083
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b.json
+@@ -0,0 +1,35 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b",
++  "number": 13,
++  "title": "Define layer contracts and enforce import boundaries",
++  "kind": "task",
++  "description": "Write down the layer rules and add one import check with a negative fixture. Out of scope: moving existing modules wholesale.",
++  "status": "todo",
++  "priority": "high",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "Core must be testable without Babylon, Havok or DOM before adapters are added",
++  "acceptance": [
++    {
++      "text": "Allowed import directions between contract, runtime, adapter, editor and exporter layers are documented against the existing api, def, core, editor packages",
++      "met": false
++    },
++    {
++      "text": "A deterministic check fails on a fixture where core imports an adapter or DOM library, and passes on the real tree",
++      "met": false
++    },
++    {
++      "text": "Contract tests run without DOM, Babylon or Havok installed",
++      "met": false
++    }
++  ],
++  "size": "s",
++  "assumptions": [
++    "Extend existing def/api packages rather than add a parallel framework"
++  ],
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.014Z",
++  "updatedAt": "2026-12-29T21:10:26.252Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-af80-73dc-bb38-266dc7d5a368.json b/.plan/tickets/01/01a2c3a3-af80-73dc-bb38-266dc7d5a368.json
+new file mode 100644
+index 0000000..62d8571
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-af80-73dc-bb38-266dc7d5a368.json
+@@ -0,0 +1,32 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-af80-73dc-bb38-266dc7d5a368",
++  "number": 14,
++  "title": "Pin Babylon.js and Havok web runtime and record loading rules",
++  "kind": "task",
++  "description": "Choose exact versions and prove local loading. Decide here how pinned npm packages coexist with the --no-npm maintenance tasks (open until probed). Out of scope: rendering features.",
++  "status": "todo",
++  "priority": "high",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "No Babylon or Havok source import exists in packages at the base commit, and maintenance tasks use --no-npm",
++  "acceptance": [
++    {
++      "text": "Exact versions and lock entries are recorded and licenses reviewed",
++      "met": false
++    },
++    {
++      "text": "A minimal headless probe loads the Havok WASM from a local file without any CDN request",
++      "met": false
++    },
++    {
++      "text": "The probe fails with a clear diagnostic when the WASM asset is missing",
++      "met": false
++    }
++  ],
++  "size": "s",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.144Z",
++  "updatedAt": "2026-12-29T21:10:26.358Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-aff8-75a6-b033-daef33dc185c.json b/.plan/tickets/01/01a2c3a3-aff8-75a6-b033-daef33dc185c.json
+new file mode 100644
+index 0000000..dbee51e
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-aff8-75a6-b033-daef33dc185c.json
+@@ -0,0 +1,32 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-aff8-75a6-b033-daef33dc185c",
++  "number": 15,
++  "title": "Define versioned scene, transform, material and collider resources with atomic save and load",
++  "kind": "task",
++  "description": "Schemas, validation and storage port for the demo scene, reusing the resource contract from NEWEB-9. Out of scope: asset browser, animation.",
++  "status": "todo",
++  "priority": "high",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "Viewport, inspector, simulation and exporter need one serializable source of truth",
++  "acceptance": [
++    {
++      "text": "Ground and cube round-trip with stable IDs, schema version and equal values",
++      "met": false
++    },
++    {
++      "text": "Unknown schema version, duplicate ID, dangling handle or non-finite number is rejected and the last valid state and file stay unchanged",
++      "met": false
++    },
++    {
++      "text": "Serialized data contains no renderer or physics objects",
++      "met": false
++    }
++  ],
++  "size": "m",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.264Z",
++  "updatedAt": "2026-12-29T21:10:26.474Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d.json b/.plan/tickets/01/01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d.json
+new file mode 100644
+index 0000000..5f2bef0
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d.json
+@@ -0,0 +1,36 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d",
++  "number": 16,
++  "title": "Implement Babylon render adapter behind a render port",
++  "kind": "task",
++  "description": "Babylon adapter that projects resource state into a viewport through a render port. Out of scope: gizmo editing and UI panels.",
++  "status": "todo",
++  "priority": "normal",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "The viewport must render resource state, not hold its own truth",
++  "acceptance": [
++    {
++      "text": "Creating, updating and removing an entity is reflected in a headless engine test",
++      "met": false
++    },
++    {
++      "text": "Picking returns the stable entity ID",
++      "met": false
++    },
++    {
++      "text": "Disposing the scene releases all meshes and listeners",
++      "met": false
++    },
++    {
++      "text": "A real browser check shows ground and cube",
++      "met": false
++    }
++  ],
++  "size": "m",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.398Z",
++  "updatedAt": "2026-12-29T21:10:26.579Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b106-7cba-b56c-fae613f68964.json b/.plan/tickets/01/01a2c3a3-b106-7cba-b56c-fae613f68964.json
+new file mode 100644
+index 0000000..8486c2d
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b106-7cba-b56c-fae613f68964.json
+@@ -0,0 +1,36 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b106-7cba-b56c-fae613f68964",
++  "number": 17,
++  "title": "Implement Havok physics adapter with play and stop",
++  "kind": "task",
++  "description": "Havok adapter building a disposable simulation world from an authoring snapshot. It may share a Babylon scene with NEWEB-16 but stays a distinct port.",
++  "status": "todo",
++  "priority": "high",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "Play must simulate a copy and leave authoring state untouched",
++  "acceptance": [
++    {
++      "text": "A dynamic cube dropped on a static ground comes to rest within a stated tolerance of ground top plus half cube height after bounded steps",
++      "met": false
++    },
++    {
++      "text": "Stop leaves the authoring snapshot unchanged and a second play starts from it",
++      "met": false
++    },
++    {
++      "text": "Invalid collider or mass data is rejected before simulation starts",
++      "met": false
++    },
++    {
++      "text": "No cross-platform bit determinism is claimed",
++      "met": false
++    }
++  ],
++  "size": "m",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.534Z",
++  "updatedAt": "2026-12-29T21:10:26.685Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b190-7b26-a56c-51a584f34548.json b/.plan/tickets/01/01a2c3a3-b190-7b26-a56c-51a584f34548.json
+new file mode 100644
+index 0000000..e1d7246
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b190-7b26-a56c-51a584f34548.json
+@@ -0,0 +1,39 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b190-7b26-a56c-51a584f34548",
++  "number": 18,
++  "title": "Relay a data update from a Deno server worker to a browser worker and the UI",
++  "kind": "task",
++  "description": "One versioned message path across the server worker, loopback transport and browser worker. Out of scope: multiplayer and public networking.",
++  "status": "todo",
++  "priority": "normal",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "Required distribution path across a real thread and process boundary",
++  "acceptance": [
++    {
++      "text": "A versioned message travels server worker, loopback transport, browser worker, UI and is observed in a browser test",
++      "met": false
++    },
++    {
++      "text": "A scene assigns one non-UI work step to a worker",
++      "met": false
++    },
++    {
++      "text": "Malformed or unknown-version messages are rejected",
++      "met": false
++    },
++    {
++      "text": "Worker error and termination are reported and listeners cleaned up",
++      "met": false
++    }
++  ],
++  "files": [
++    "packages/engine/packages/core/thread/thread.manager.ts"
++  ],
++  "size": "m",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.672Z",
++  "updatedAt": "2026-12-29T21:10:26.789Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b219-7672-b0d2-ac6a7c44086f.json b/.plan/tickets/01/01a2c3a3-b219-7672-b0d2-ac6a7c44086f.json
+new file mode 100644
+index 0000000..c485950
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b219-7672-b0d2-ac6a7c44086f.json
+@@ -0,0 +1,32 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b219-7672-b0d2-ac6a7c44086f",
++  "number": 19,
++  "title": "Expose a typed tool extension interface with one sample inspector tool",
++  "kind": "task",
++  "description": "Registration contract plus one sample inspector tool. Out of scope: plugin discovery or marketplace.",
++  "status": "todo",
++  "priority": "normal",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "New tool types must not require editing the runtime core",
++  "acceptance": [
++    {
++      "text": "A sample resource tool is registered through the documented interface with no change in core files",
++      "met": false
++    },
++    {
++      "text": "Duplicate or incompatible registration fails explicitly",
++      "met": false
++    },
++    {
++      "text": "Tool edits go through validated resource updates",
++      "met": false
++    }
++  ],
++  "size": "s",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.809Z",
++  "updatedAt": "2026-12-29T21:10:26.896Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b2a7-782f-88c8-8ee62e9392de.json b/.plan/tickets/01/01a2c3a3-b2a7-782f-88c8-8ee62e9392de.json
+new file mode 100644
+index 0000000..163f5be
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b2a7-782f-88c8-8ee62e9392de.json
+@@ -0,0 +1,43 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b2a7-782f-88c8-8ee62e9392de",
++  "number": 20,
++  "title": "Build the Neweb 3D workbench: viewport, scene tree and schema-driven inspector",
++  "kind": "task",
++  "description": "Compose viewport, scene tree and inspector over public Neweb interfaces. Saving goes through the storage port inside the local trust boundary from NEWEB-5.",
++  "status": "todo",
++  "priority": "high",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "The product gate is authoring through Neweb, not viewport-only mutation",
++  "acceptance": [
++    {
++      "text": "User creates and selects objects and edits transform, color and collider or physics fields",
++      "met": false
++    },
++    {
++      "text": "Each edit is a validated resource command visible in tree, inspector and viewport",
++      "met": false
++    },
++    {
++      "text": "Save and reload reproduces the state",
++      "met": false
++    },
++    {
++      "text": "Invalid input shows an error and changes nothing",
++      "met": false
++    },
++    {
++      "text": "Play and stop buttons run the physics adapter",
++      "met": false
++    }
++  ],
++  "size": "l",
++  "assumptions": [
++    "Keep the existing SolidJS web package as the canonical UI unless NEWEB-6 disproves it"
++  ],
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:14.951Z",
++  "updatedAt": "2026-12-29T21:10:27.001Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b345-77cb-b84e-a8b9ac104e3f.json b/.plan/tickets/01/01a2c3a3-b345-77cb-b84e-a8b9ac104e3f.json
+new file mode 100644
+index 0000000..83446dc
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b345-77cb-b84e-a8b9ac104e3f.json
+@@ -0,0 +1,32 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b345-77cb-b84e-a8b9ac104e3f",
++  "number": 21,
++  "title": "Run the independent v0.1 acceptance gate from a clean checkout",
++  "kind": "task",
++  "description": "Independent verification only. Findings become new tickets for human review, the gates are not edited.",
++  "status": "todo",
++  "priority": "high",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "Release evidence must not depend on the public license decision in NEWEB-7",
++  "acceptance": [
++    {
++      "text": "Every product gate of the Revision 2 brief has a recorded command and observed result",
++      "met": false
++    },
++    {
++      "text": "The active release path passes strict type checking without no-check and its file set is listed",
++      "met": false
++    },
++    {
++      "text": "Dependencies are pinned, security and platform limits documented, no public server is exposed",
++      "met": false
++    }
++  ],
++  "size": "m",
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:15.109Z",
++  "updatedAt": "2026-12-29T21:10:27.103Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b968-73ba-91a4-69ce3d99850f.json b/.plan/tickets/01/01a2c3a3-b968-73ba-91a4-69ce3d99850f.json
+new file mode 100644
+index 0000000..f5cf8c1
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b968-73ba-91a4-69ce3d99850f.json
+@@ -0,0 +1,23 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b968-73ba-91a4-69ce3d99850f",
++  "number": 22,
++  "title": "Which export target is tested first for v0.1?",
++  "kind": "decision",
++  "description": "",
++  "status": "todo",
++  "priority": "normal",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2bf99-b543-7b99-923d-c808a6ca460d",
++  "why": "Owner intent names a Windows exe, the brief only requires one really tested target. Provisional default Linux, does not block earlier work.",
++  "decision": {
++    "owner": "human",
++    "criteria": [],
++    "chosen": null,
++    "reversible": true
++  },
++  "createdBy": "planner",
++  "createdAt": "2026-12-29T21:10:16.680Z",
++  "updatedAt": "2026-12-29T21:10:16.680Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b96d-7ca2-a8fe-22eedc2ac17c.json b/.plan/tickets/01/01a2c3a3-b96d-7ca2-a8fe-22eedc2ac17c.json
+new file mode 100644
+index 0000000..4918e01
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b96d-7ca2-a8fe-22eedc2ac17c.json
+@@ -0,0 +1,20 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b96d-7ca2-a8fe-22eedc2ac17c",
++  "number": 23,
++  "title": "Linux x86_64",
++  "kind": "option",
++  "description": "",
++  "status": "todo",
++  "priority": "normal",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2c3a3-b968-73ba-91a4-69ce3d99850f",
++  "option": {
++    "pros": [],
++    "cons": [],
++    "scores": {}
++  },
++  "createdAt": "2026-12-29T21:10:16.685Z",
++  "updatedAt": "2026-12-29T21:10:16.685Z"
++}
+diff --git a/.plan/tickets/01/01a2c3a3-b973-75e8-bac5-1fa8a6c42689.json b/.plan/tickets/01/01a2c3a3-b973-75e8-bac5-1fa8a6c42689.json
+new file mode 100644
+index 0000000..ff8c3de
+--- /dev/null
++++ b/.plan/tickets/01/01a2c3a3-b973-75e8-bac5-1fa8a6c42689.json
+@@ -0,0 +1,20 @@
++{
++  "schemaVersion": 1,
++  "id": "01a2c3a3-b973-75e8-bac5-1fa8a6c42689",
++  "number": 24,
++  "title": "Windows x86_64",
++  "kind": "option",
++  "description": "",
++  "status": "todo",
++  "priority": "normal",
++  "labels": [],
++  "properties": {},
++  "parentId": "01a2c3a3-b968-73ba-91a4-69ce3d99850f",
++  "option": {
++    "pros": [],
++    "cons": [],
++    "scores": {}
++  },
++  "createdAt": "2026-12-29T21:10:16.691Z",
++  "updatedAt": "2026-12-29T21:10:16.691Z"
++}
+diff --git a/PLAN-INDEX.json b/PLAN-INDEX.json
+index fe47c93..f5b96cf 100644
+--- a/PLAN-INDEX.json
++++ b/PLAN-INDEX.json
+@@ -8,6 +8,10 @@
+     ".plan/comments/01/01a2bfb8-11fd-70cc-9619-9358d5ca225f.json",
+     ".plan/comments/01/01a2bfbe-d86b-7bcd-8075-56edf9407e4b.json",
+     ".plan/comments/01/01a2bfc1-3557-72d8-aada-6c820c727403.json",
++    ".plan/comments/01/01a2c3a3-ae88-7d66-b162-fb42d9b0a12d.json",
++    ".plan/comments/01/01a2c3a3-b43c-78db-89c0-21f8ea461f26.json",
++    ".plan/comments/01/01a2c3a3-b892-74a3-860d-5e8a74b7b5a1.json",
++    ".plan/comments/01/01a2c3a3-b8f7-7998-b629-33ee30504996.json",
+     ".plan/config.json",
+     ".plan/goals/01/01a2bf9f-0ae6-73e4-87ef-33b27da83e9e.md",
+     ".plan/relationships/01/01a2bf99-b5f9-76c0-a0b1-007012bbedc8.json",
+@@ -29,6 +33,30 @@
+     ".plan/relationships/01/01a2bfa3-5fb4-7c89-9de1-5f8ad5c5794f.json",
+     ".plan/relationships/01/01a2bfa3-5fb9-774d-957e-0a32f86a355e.json",
+     ".plan/relationships/01/01a2bfa3-6012-7124-8c66-0d860b893000.json",
++    ".plan/relationships/01/01a2c3a3-af04-74e9-8aa2-a5340d2c8afd.json",
++    ".plan/relationships/01/01a2c3a3-af86-7e5e-8325-69f3b6f798d5.json",
++    ".plan/relationships/01/01a2c3a3-afff-7d52-8be2-13fd95b27323.json",
++    ".plan/relationships/01/01a2c3a3-b005-7b7c-914d-d93dc7a7eb97.json",
++    ".plan/relationships/01/01a2c3a3-b085-7982-b1be-4c7986ed3e0a.json",
++    ".plan/relationships/01/01a2c3a3-b08b-740f-a1ba-55411966d1fc.json",
++    ".plan/relationships/01/01a2c3a3-b10d-7915-a0b7-b3fe24a11044.json",
++    ".plan/relationships/01/01a2c3a3-b111-7384-8ac6-1cd57bc18968.json",
++    ".plan/relationships/01/01a2c3a3-b198-7310-becd-2bd18a924a61.json",
++    ".plan/relationships/01/01a2c3a3-b19d-761c-a5fa-190e528c7dc0.json",
++    ".plan/relationships/01/01a2c3a3-b221-76af-ad5d-191e80f03c8e.json",
++    ".plan/relationships/01/01a2c3a3-b226-7568-88f8-1ab4ecc3ee81.json",
++    ".plan/relationships/01/01a2c3a3-b2b0-7dea-a434-5210c9514e87.json",
++    ".plan/relationships/01/01a2c3a3-b2bf-7f40-950a-02ca02527eff.json",
++    ".plan/relationships/01/01a2c3a3-b2c5-7eef-a06d-b2a611a7b6a7.json",
++    ".plan/relationships/01/01a2c3a3-b2cc-7322-962d-0fbb6fecb7cb.json",
++    ".plan/relationships/01/01a2c3a3-b34e-75f6-8d1c-aef6a6c40566.json",
++    ".plan/relationships/01/01a2c3a3-b356-799e-bd66-b9d2bb666ba3.json",
++    ".plan/relationships/01/01a2c3a3-b35c-76fe-881d-7dbe456b7989.json",
++    ".plan/relationships/01/01a2c3a3-b362-7378-ae91-2f8ab024b44b.json",
++    ".plan/relationships/01/01a2c3a3-b757-711b-8eb7-b967b73f07b3.json",
++    ".plan/relationships/01/01a2c3a3-b7c5-7c11-a23a-ac45d6de1a2c.json",
++    ".plan/relationships/01/01a2c3a3-b830-763c-b570-441f72ce07d8.json",
++    ".plan/relationships/01/01a2c3a3-b980-721c-8262-464919265e2b.json",
+     ".plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json",
+     ".plan/tickets/01/01a2bf99-b58b-7ac9-9e72-68d7cded8ec3.json",
+     ".plan/tickets/01/01a2bf99-b5f4-7a24-ba7f-a2bbada5e038.json",
+@@ -40,6 +68,18 @@
+     ".plan/tickets/01/01a2bf9e-f088-79b3-957e-bb4c5d3bb61f.json",
+     ".plan/tickets/01/01a2bfa0-b1a5-7997-b6b9-f1869945bfb1.json",
+     ".plan/tickets/01/01a2bfa3-5fad-762a-9043-257eed0b1aa5.json",
+-    ".plan/tickets/01/01a2bfb8-0f90-7072-8d0a-4203d07cf209.json"
++    ".plan/tickets/01/01a2bfb8-0f90-7072-8d0a-4203d07cf209.json",
++    ".plan/tickets/01/01a2c3a3-aefe-7f42-a258-0e9c6ab20b5b.json",
++    ".plan/tickets/01/01a2c3a3-af80-73dc-bb38-266dc7d5a368.json",
++    ".plan/tickets/01/01a2c3a3-aff8-75a6-b033-daef33dc185c.json",
++    ".plan/tickets/01/01a2c3a3-b07f-72d1-b8ed-8f0a4e61086d.json",
++    ".plan/tickets/01/01a2c3a3-b106-7cba-b56c-fae613f68964.json",
++    ".plan/tickets/01/01a2c3a3-b190-7b26-a56c-51a584f34548.json",
++    ".plan/tickets/01/01a2c3a3-b219-7672-b0d2-ac6a7c44086f.json",
++    ".plan/tickets/01/01a2c3a3-b2a7-782f-88c8-8ee62e9392de.json",
++    ".plan/tickets/01/01a2c3a3-b345-77cb-b84e-a8b9ac104e3f.json",
++    ".plan/tickets/01/01a2c3a3-b968-73ba-91a4-69ce3d99850f.json",
++    ".plan/tickets/01/01a2c3a3-b96d-7ca2-a8fe-22eedc2ac17c.json",
++    ".plan/tickets/01/01a2c3a3-b973-75e8-bac5-1fa8a6c42689.json"
+   ]
+ }

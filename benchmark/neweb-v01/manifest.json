@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "experiment": "neweb-v01-plan-refinement",
+  "source": {
+    "repo": "https://github.com/erfan-robot/neweb",
+    "commit": "60046df63712d4878ce4b8cd8479529018f4fd2f",
+    "tree": "bc799d0da9652c2a3aa97f50c0411385892a2d4e"
+  },
+  "plantoolPin": "fa63c3fe6742462ed931fc573c6b2f15c05e994d",
+  "denoValidated": "2.9.10",
+  "commonProductGates": "PRODUCT-GATES.md",
+  "arms": {
+    "P0": {
+      "patch": "P0-activation.patch",
+      "ticketRecords": 12,
+      "ready": "NEWEB-3",
+      "normalization": "Open parent NEWEB-1 from in_planning to todo only so both arms can retrieve tickets.",
+      "tree": "4634299dacfd56bd4b894cee345c04b031291da9"
+    },
+    "P1": {
+      "patch": "P1-refined.patch",
+      "ticketRecords": 24,
+      "ready": "NEWEB-3",
+      "newTasks": 9,
+      "decisions": 1,
+      "options": 2,
+      "tree": "e21f22136be8bfb0b3b45316ca0fbf73a237b2ad"
+    }
+  },
+  "independentlyVerified": {
+    "applyCheckP1": true,
+    "validate": "both valid",
+    "consistencyWarnings": 0,
+    "p1NoNewAcceptanceEvidence": true,
+    "p1PlanOnly": true
+  },
+  "planningObservedReported": {
+    "seconds": 65.1,
+    "nativeCallsApprox": 71,
+    "measurement": "Self-reported by external planner; elapsed wall time includes generation between calls; no independent timing measurement."
+  },
+  "implementationExperiment": {
+    "status": "not_started",
+    "sameModel": true,
+    "sameSettings": true,
+    "sameBudget": true,
+    "sameProductGates": true,
+    "samePlantoolVersion": true,
+    "independentReview": true,
+    "noNewNormativeTickets": true,
+    "commonExportTarget": "unresolved, agree before exporter acceptance",
+    "noProductImplementationTestsYet": true
+  },
+  "sha256": {
+    "P0-activation.patch": "8df2f8ae73ffbacac1a350fc53b689f31d78cd6b63d35d90db374536cae25e9e",
+    "P1-refined.patch": "c5264e95cb4efe1c98bb8970a8ec9813cafd41350b160749ac9788da50f1851b",
+    "PRODUCT-GATES.md": "1ed1b38f23c06d6d3f71091c10bf5b6518186184b9c9dab6c86fc96d37a0f0c5"
+  }
+}
