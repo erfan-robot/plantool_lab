@@ -1,0 +1,20 @@
+diff --git a/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json b/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json
+index 0f24e7920ef1366163f54f4c593b2d8b405c2b9f..d52cc2cddfbf98f750e02098bb92625e7c046787 100644
+--- a/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json
++++ b/.plan/tickets/01/01a2bf99-b543-7b99-923d-c808a6ca460d.json
+@@ -5,7 +5,7 @@
+   "title": "Recover a schema-driven resource and tool framework",
+   "kind": "feature",
+   "description": "Owner intent: Godot-inspired editable resources with fixed schemas. Developers can build their own tools, inject typed resources in program code, and let the framework manage distribution and updates. Prefer language-neutral data and a versioned protocol, with TypeScript/Deno as the initial implementation. Recover the minimal runtime first; prove resource behavior before expanding the editor or additional language adapters.",
+-  "status": "in_planning",
++  "status": "todo",
+   "priority": "high",
+   "labels": [],
+   "properties": {},
+@@ -31,5 +31,5 @@
+   ],
+   "createdBy": "Dot",
+   "createdAt": "2026-12-29T02:20:51.394Z",
+-  "updatedAt": "2026-12-29T02:50:53.289Z"
++  "updatedAt": "2026-12-29T21:14:15.143Z"
+ }

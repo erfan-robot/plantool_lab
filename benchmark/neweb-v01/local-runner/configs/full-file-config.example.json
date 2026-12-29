@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "seed": "/ABS/LAB/source",
+  "expectedTree": "e21f22136be8bfb0b3b45316ca0fbf73a237b2ad",
+  "gitExecutable": "/usr/bin/git",
+  "adapter": {
+    "executable": "/ABS/DENO",
+    "args": [
+      "run",
+      "--no-config",
+      "--no-lock",
+      "--no-npm",
+      "--no-remote",
+      "--allow-read",
+      "--allow-run=/ABS/DENO,/ABS/NODE,/usr/bin/git",
+      "--allow-env",
+      "--allow-sys",
+      "/ABS/LAB/plantool-adapter/adapter.ts",
+      "/ABS/LAB/adapter-ARM.json"
+    ]
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:11434/api/generate",
+    "name": "neweb-qwen38-local:4b-q4",
+    "context": 4096,
+    "maxTokens": 1024,
+    "seed": 1,
+    "fixture": false
+  },
+  "limits": {
+    "wallMs": 240000,
+    "modelMs": 90000,
+    "checkMs": 20000,
+    "adapterMs": 20000,
+    "attemptsPerTicket": 2,
+    "maxTickets": 1,
+    "maxPromptBytes": 10000,
+    "maxResponseBytes": 65536,
+    "maxFileBytes": 16000
+  },
+  "commonGates": "End goal: TypeScript-first Godot-inspired Neweb 3D Workbench with schema-defined Resources, typed injection, separate core, Babylon/Havok adapters, editor tools, worker data flow and standalone Deno/static export. Only one bounded step of restoring the existing typed runtime now, not a rewrite or a completed product.",
+  "tickets": {
+    "NEWEB-3": {
+      "files": [
+        {
+          "path": "packages/engine/packages/core/index.ts",
+          "create": false
+        },
+        {
+          "path": "packages/engine/packages/core/index.d.ts",
+          "create": false
+        }
+      ],
+      "check": [],
+      "tests": [
+        "factory-gate/neweb3.test.ts"
+      ],
+      "expectedTests": 1,
+      "gateFiles": [
+        {
+          "path": "factory-gate/neweb3.test.ts",
+          "source": "/ABS/LAB/gates/neweb3-static.test.ts",
+          "sha256": "46d1247304fefe4a9e24a97d13888b4a383017ea2115313f11f8428390c91adf"
+        }
+      ],
+      "read": [
+        "packages/engine/packages/core/index.ts",
+        "packages/engine/packages/core/index.d.ts"
+      ],
+      "staticOnly": true,
+      "closeTicket": false,
+      "taskHint": "First compiler diagnostics are missing modules core/index.ts -> ../api/api.ts and core/index.d.ts -> ../api/index.d.ts. Actual api directory: api.d.ts, index.ts, neweb.api.types.d.ts, neweb.component.api.types.d.ts, neweb.tool.api.types.d.ts. Repair only those two stale type-only barrel exports using existing type definitions; preserve every other line. Do not claim whole ticket done. Return full replacements for both files."
+    }
+  }
+}

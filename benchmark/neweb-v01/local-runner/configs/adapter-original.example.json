@@ -1,0 +1,9 @@
+{
+  "arm": "original",
+  "executable": "/ABS/NODE",
+  "git": "/usr/bin/git",
+  "toolRoot": "/ABS/LAB/original-plantool",
+  "home": "/ABS/LAB/original-home",
+  "denoDir": "/ABS/LAB/original-cache",
+  "allowFixture": false
+}

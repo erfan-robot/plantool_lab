@@ -1,0 +1,9 @@
+{
+  "arm": "fork",
+  "executable": "/ABS/DENO",
+  "git": "/usr/bin/git",
+  "toolRoot": "/ABS/LAB/fork-plantool",
+  "home": "/ABS/LAB/fork-home",
+  "denoDir": "/ABS/LAB/fork-cache",
+  "allowFixture": false
+}
