@@ -1,0 +1,24 @@
+diff --git a/packages/engine/packages/core/index.d.ts b/packages/engine/packages/core/index.d.ts
+index 8e4af90d108f95e1163307643d88786bd8c54449..bb0eeadbc5d23f177e8521f80a4612589068f678 100644
+--- a/packages/engine/packages/core/index.d.ts
++++ b/packages/engine/packages/core/index.d.ts
+@@ -2,7 +2,7 @@ export type * from "./thread/index.ts";
+ export type * from "./thread/event.type.ts";
+ export type * from "./utils/index.ts";
+ export type * from "./../def/index.d.ts";
+-export type * from "./../api/index.d.ts";
++export type * from "./../api/api.d.ts";
+ export type * from "./primitives/index.ts";
+ export type * from "./loader/index.ts";
+ export type * from "./context/index.ts";
+diff --git a/packages/engine/packages/core/index.ts b/packages/engine/packages/core/index.ts
+index 3a6a62b4d05407e4bf87067ae07da1855cdd9364..dffdbcf1af1b8f8f3c4c504c187109782cdbd5de 100644
+--- a/packages/engine/packages/core/index.ts
++++ b/packages/engine/packages/core/index.ts
+@@ -1,5 +1,5 @@
+ export type * from "./index.d.ts";
+-export type * from "./../api/api.ts";
++export type * from "./../api/api.d.ts";
+ export type * from "./thread/index.ts";
+ export * from "./primitives/index.ts";
+ export * from "./utils/index.ts"

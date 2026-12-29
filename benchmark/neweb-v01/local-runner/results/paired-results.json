@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "experiment": "neweb-pocket-factory-first-microstep",
+  "baseline": {
+    "schemaVersion": 1,
+    "host": "Apple M1, 8GB",
+    "deno": "2.9.9",
+    "node": "26.15.1",
+    "ollama": "0.40.26",
+    "model": "empero-ai/Qwen3.8-4B-Distill-GGUF Q4_K_M",
+    "modelRevision": "391fc7d103e3942a408def3e4f51c2f85d464417",
+    "modelSha256": "dec96e8cf2e11b613bb46513dec485377f9ca5a351e71712ee0e244f287c6790",
+    "sourceCommit": "60046df63712d4878ce4b8cd8479529018f4fd2f",
+    "p1Tree": "e21f22136be8bfb0b3b45316ca0fbf73a237b2ad",
+    "referenceCalibration": {
+      "strictDiagnosticsBefore": 402,
+      "afterOwnKnownCorrection": 350,
+      "legacySmokeBefore": "3/3",
+      "legacySmokeAfter": "3/3",
+      "notModelResult": true
+    },
+    "gates": {
+      "staticGateSha256": "46d1247304fefe4a9e24a97d13888b4a383017ea2115313f11f8428390c91adf",
+      "closedTicket": false
+    },
+    "settings": {
+      "temperature": 0,
+      "seed": 1,
+      "numCtx": 4096,
+      "maxTokens": 1024,
+      "wallMsPerArm": 240000,
+      "attemptsPerTicket": 2,
+      "sequential": true,
+      "unloadBetweenArms": true
+    }
+  },
+  "pairs": [
+    {
+      "number": 1,
+      "mode": "full-file/full-context",
+      "order": [
+        "original",
+        "fork"
+      ],
+      "arms": {
+        "original": {
+          "wallMs": 62633,
+          "acceptedMicrosteps": 0,
+          "closedTickets": 0,
+          "attempts": {
+            "NEWEB-3": 2
+          },
+          "modelCalls": [
+            {
+              "attempt": 1,
+              "ok": true,
+              "promptBytes": 8855,
+              "wallMs": 38635,
+              "promptTokens": 2956,
+              "evalTokens": 283,
+              "promptEvalNs": 16741155999,
+              "evalNs": 19242853000,
+              "totalNs": 38569078750,
+              "loadNs": 2563996750,
+              "doneReason": "stop"
+            },
+            {
+              "attempt": 2,
+              "ok": true,
+              "promptBytes": 8905,
+              "wallMs": 22496,
+              "promptTokens": 2965,
+              "evalTokens": 283,
+              "promptEvalNs": 3485166000,
+              "evalNs": 18957965000,
+              "totalNs": 22470253709,
+              "loadNs": 9338792,
+              "doneReason": "stop"
+            }
+          ],
+          "retrieval": [
+            {
+              "adapterWallMs": 329,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 69.74720799999999,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 68.90341699999999,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 75.79625000000001,
+                  "exitCode": 0,
+                  "stdoutBytes": 5915,
+                  "stdoutSha256": "0f374000932887fcf959fe4a95c711135ea71a326ddf9e8e8d59fc5f67429c26",
+                  "rawFullBytes": 5914
+                }
+              ]
+            },
+            {
+              "adapterWallMs": 609,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 235.02654200000003,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 72.67479200000002,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 79.05208299999998,
+                  "exitCode": 0,
+                  "stdoutBytes": 5915,
+                  "stdoutSha256": "0f374000932887fcf959fe4a95c711135ea71a326ddf9e8e8d59fc5f67429c26",
+                  "rawFullBytes": 5914
+                }
+              ]
+            }
+          ],
+          "checks": [],
+          "rejections": [
+            "No useful code diff or unexpected candidate paths.",
+            "No useful code diff or unexpected candidate paths."
+          ],
+          "stop": "Blocked NEWEB-3: No useful code diff or unexpected candidate paths."
+        },
+        "fork": {
+          "wallMs": 59703,
+          "acceptedMicrosteps": 0,
+          "closedTickets": 0,
+          "attempts": {
+            "NEWEB-3": 2
+          },
+          "modelCalls": [
+            {
+              "attempt": 1,
+              "ok": true,
+              "promptBytes": 8855,
+              "wallMs": 36104,
+              "promptTokens": 2956,
+              "evalTokens": 283,
+              "promptEvalNs": 15941240000,
+              "evalNs": 18812566000,
+              "totalNs": 36087185875,
+              "loadNs": 1301804250,
+              "doneReason": "stop"
+            },
+            {
+              "attempt": 2,
+              "ok": true,
+              "promptBytes": 8905,
+              "wallMs": 22250,
+              "promptTokens": 2965,
+              "evalTokens": 283,
+              "promptEvalNs": 3199153000,
+              "evalNs": 18998510000,
+              "totalNs": 22209505916,
+              "loadNs": 1034583,
+              "doneReason": "stop"
+            }
+          ],
+          "retrieval": [
+            {
+              "adapterWallMs": 400,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 120.522,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 65.88349999999997,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 88.03941699999996,
+                  "exitCode": 0,
+                  "stdoutBytes": 6150,
+                  "stdoutSha256": "836cf203457910d816a361312fd45fabb6667f6c7fd35f5bcfbdf763e36fa7ae",
+                  "rawFullBytes": 6149
+                }
+              ]
+            },
+            {
+              "adapterWallMs": 391,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 105.500542,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 66.09929200000002,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 85.66029200000003,
+                  "exitCode": 0,
+                  "stdoutBytes": 6150,
+                  "stdoutSha256": "836cf203457910d816a361312fd45fabb6667f6c7fd35f5bcfbdf763e36fa7ae",
+                  "rawFullBytes": 6149
+                }
+              ]
+            }
+          ],
+          "checks": [],
+          "rejections": [
+            "No useful code diff or unexpected candidate paths.",
+            "No useful code diff or unexpected candidate paths."
+          ],
+          "stop": "Blocked NEWEB-3: No useful code diff or unexpected candidate paths."
+        }
+      }
+    },
+    {
+      "number": 2,
+      "mode": "replace-exact/compact",
+      "order": [
+        "fork",
+        "original"
+      ],
+      "arms": {
+        "original": {
+          "wallMs": 14585,
+          "acceptedMicrosteps": 0,
+          "closedTickets": 0,
+          "attempts": {
+            "NEWEB-3": 2
+          },
+          "modelCalls": [
+            {
+              "attempt": 1,
+              "ok": true,
+              "promptBytes": 1412,
+              "editMode": "replace-exact",
+              "contextMode": "compact",
+              "wallMs": 6364,
+              "promptTokens": 311,
+              "evalTokens": 63,
+              "promptEvalNs": 1823116000,
+              "evalNs": 3472028000,
+              "totalNs": 6346511125,
+              "loadNs": 1043383292,
+              "doneReason": "stop"
+            },
+            {
+              "attempt": 2,
+              "ok": true,
+              "promptBytes": 2035,
+              "editMode": "replace-exact",
+              "contextMode": "compact",
+              "wallMs": 6199,
+              "promptTokens": 484,
+              "evalTokens": 63,
+              "promptEvalNs": 2654608000,
+              "evalNs": 3530641000,
+              "totalNs": 6190626125,
+              "loadNs": 649125,
+              "doneReason": "stop"
+            }
+          ],
+          "retrieval": [
+            {
+              "adapterWallMs": 434,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 176.476041,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 65.77937500000002,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 80.20850000000002,
+                  "exitCode": 0,
+                  "stdoutBytes": 5915,
+                  "stdoutSha256": "0f374000932887fcf959fe4a95c711135ea71a326ddf9e8e8d59fc5f67429c26",
+                  "rawFullBytes": 5914
+                }
+              ]
+            },
+            {
+              "adapterWallMs": 310,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 75.47250000000001,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 67.93787499999999,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 74.60716599999998,
+                  "exitCode": 0,
+                  "stdoutBytes": 5915,
+                  "stdoutSha256": "0f374000932887fcf959fe4a95c711135ea71a326ddf9e8e8d59fc5f67429c26",
+                  "rawFullBytes": 5914
+                }
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "attempt": 1,
+              "results": [
+                {
+                  "ok": false,
+                  "code": 1,
+                  "wallMs": 395,
+                  "timeout": false,
+                  "outputLimit": false,
+                  "kind": "static-test"
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "results": [
+                {
+                  "ok": false,
+                  "code": 1,
+                  "wallMs": 402,
+                  "timeout": false,
+                  "outputLimit": false,
+                  "kind": "static-test"
+                }
+              ]
+            }
+          ],
+          "rejections": [
+            "Independent check/test rejected proposal.",
+            "Independent check/test rejected proposal."
+          ],
+          "stop": "Blocked NEWEB-3: Independent check/test rejected proposal.",
+          "observedProposal": "Correct api/api.d.ts target in core/index.ts; wrong leaf neweb.api.types.d.ts target in core/index.d.ts."
+        },
+        "fork": {
+          "wallMs": 16304,
+          "acceptedMicrosteps": 0,
+          "closedTickets": 0,
+          "attempts": {
+            "NEWEB-3": 2
+          },
+          "modelCalls": [
+            {
+              "attempt": 1,
+              "ok": true,
+              "promptBytes": 1412,
+              "editMode": "replace-exact",
+              "contextMode": "compact",
+              "wallMs": 7906,
+              "promptTokens": 311,
+              "evalTokens": 63,
+              "promptEvalNs": 1827539000,
+              "evalNs": 3482725000,
+              "totalNs": 7882376917,
+              "loadNs": 2557057959,
+              "doneReason": "stop"
+            },
+            {
+              "attempt": 2,
+              "ok": true,
+              "promptBytes": 2031,
+              "editMode": "replace-exact",
+              "contextMode": "compact",
+              "wallMs": 6333,
+              "promptTokens": 485,
+              "evalTokens": 63,
+              "promptEvalNs": 2808447000,
+              "evalNs": 3510491000,
+              "totalNs": 6324641666,
+              "loadNs": 739208,
+              "doneReason": "stop"
+            }
+          ],
+          "retrieval": [
+            {
+              "adapterWallMs": 384,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 114.53441699999999,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 67.543917,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 86.596667,
+                  "exitCode": 0,
+                  "stdoutBytes": 6150,
+                  "stdoutSha256": "836cf203457910d816a361312fd45fabb6667f6c7fd35f5bcfbdf763e36fa7ae",
+                  "rawFullBytes": 6149
+                }
+              ]
+            },
+            {
+              "adapterWallMs": 366,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 99.548625,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 65.328791,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 82.48045800000003,
+                  "exitCode": 0,
+                  "stdoutBytes": 6150,
+                  "stdoutSha256": "836cf203457910d816a361312fd45fabb6667f6c7fd35f5bcfbdf763e36fa7ae",
+                  "rawFullBytes": 6149
+                }
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "attempt": 1,
+              "results": [
+                {
+                  "ok": false,
+                  "code": 1,
+                  "wallMs": 402,
+                  "timeout": false,
+                  "outputLimit": false,
+                  "kind": "static-test"
+                }
+              ]
+            },
+            {
+              "attempt": 2,
+              "results": [
+                {
+                  "ok": false,
+                  "code": 1,
+                  "wallMs": 407,
+                  "timeout": false,
+                  "outputLimit": false,
+                  "kind": "static-test"
+                }
+              ]
+            }
+          ],
+          "rejections": [
+            "Independent check/test rejected proposal.",
+            "Independent check/test rejected proposal."
+          ],
+          "stop": "Blocked NEWEB-3: Independent check/test rejected proposal.",
+          "observedProposal": "Correct api/api.d.ts target in core/index.ts; wrong leaf neweb.api.types.d.ts target in core/index.d.ts."
+        }
+      }
+    },
+    {
+      "number": 3,
+      "mode": "replace-exact/compact+actual-api-export-context",
+      "order": [
+        "original",
+        "fork"
+      ],
+      "arms": {
+        "original": {
+          "wallMs": 8038,
+          "acceptedMicrosteps": 1,
+          "closedTickets": 0,
+          "attempts": {
+            "NEWEB-3": 1
+          },
+          "modelCalls": [
+            {
+              "attempt": 1,
+              "ok": true,
+              "promptBytes": 1800,
+              "editMode": "replace-exact",
+              "contextMode": "compact",
+              "wallMs": 6789,
+              "promptTokens": 416,
+              "evalTokens": 60,
+              "promptEvalNs": 2357708000,
+              "evalNs": 3345358000,
+              "totalNs": 6768709833,
+              "loadNs": 1044458042,
+              "doneReason": "stop"
+            }
+          ],
+          "retrieval": [
+            {
+              "adapterWallMs": 330,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 73.61525,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 70.544333,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 75.01649999999998,
+                  "exitCode": 0,
+                  "stdoutBytes": 5915,
+                  "stdoutSha256": "0f374000932887fcf959fe4a95c711135ea71a326ddf9e8e8d59fc5f67429c26",
+                  "rawFullBytes": 5914
+                }
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "attempt": 1,
+              "results": [
+                {
+                  "ok": true,
+                  "code": 0,
+                  "wallMs": 408,
+                  "timeout": false,
+                  "outputLimit": false,
+                  "kind": "static-test"
+                }
+              ]
+            }
+          ],
+          "rejections": [],
+          "stop": "Accepted micro-step NEWEB-3; full ticket remains open",
+          "acceptedPatchSha256": "13a0c5ba20f23b87ebd28c04f2a9370b8416080fc69471306b75f5db33b793d2",
+          "independentRuntime": {
+            "strictDiagnostics": 350,
+            "strictPass": false,
+            "legacySmoke": "3/3",
+            "planUnchanged": true
+          }
+        },
+        "fork": {
+          "wallMs": 8036,
+          "acceptedMicrosteps": 1,
+          "closedTickets": 0,
+          "attempts": {
+            "NEWEB-3": 1
+          },
+          "modelCalls": [
+            {
+              "attempt": 1,
+              "ok": true,
+              "promptBytes": 1800,
+              "editMode": "replace-exact",
+              "contextMode": "compact",
+              "wallMs": 6763,
+              "promptTokens": 416,
+              "evalTokens": 60,
+              "promptEvalNs": 2350431000,
+              "evalNs": 3350589000,
+              "totalNs": 6749659500,
+              "loadNs": 1040507458,
+              "doneReason": "stop"
+            }
+          ],
+          "retrieval": [
+            {
+              "adapterWallMs": 361,
+              "native": [
+                {
+                  "command": [
+                    "next",
+                    "--limit",
+                    "1",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 99.28108300000001,
+                  "exitCode": 0,
+                  "stdoutBytes": 485,
+                  "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+                },
+                {
+                  "command": [
+                    "ticket",
+                    "show",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 66.52966599999999,
+                  "exitCode": 0,
+                  "stdoutBytes": 1319,
+                  "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+                },
+                {
+                  "command": [
+                    "context",
+                    "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+                    "--budget",
+                    "1048576",
+                    "--format",
+                    "json"
+                  ],
+                  "wallMs": 83.982583,
+                  "exitCode": 0,
+                  "stdoutBytes": 6150,
+                  "stdoutSha256": "836cf203457910d816a361312fd45fabb6667f6c7fd35f5bcfbdf763e36fa7ae",
+                  "rawFullBytes": 6149
+                }
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "attempt": 1,
+              "results": [
+                {
+                  "ok": true,
+                  "code": 0,
+                  "wallMs": 400,
+                  "timeout": false,
+                  "outputLimit": false,
+                  "kind": "static-test"
+                }
+              ]
+            }
+          ],
+          "rejections": [],
+          "stop": "Accepted micro-step NEWEB-3; full ticket remains open",
+          "acceptedPatchSha256": "13a0c5ba20f23b87ebd28c04f2a9370b8416080fc69471306b75f5db33b793d2",
+          "independentRuntime": {
+            "strictDiagnostics": 350,
+            "strictPass": false,
+            "legacySmoke": "3/3",
+            "planUnchanged": true
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Same frozen P1 and same normalized Plantool context; differences in retrieval timing only in these runs.",
+    "Sequential trial order, no repeated statistical pairs; not end-to-end software productivity.",
+    "Third pair uses additional human-prepared compiler/module context after failures, not autonomous context discovery.",
+    "Static gate only, independently checked strict diagnostic count and legacy smoke after accepted identical patch. Strict active runtime still fails, NEWEB-3 remains open, no ticket closure or publishing.",
+    "The model was unloaded between arms; filesystem/OS cache effects may differ. Local setup/preflight and human planning separately excluded."
+  ]
+}
