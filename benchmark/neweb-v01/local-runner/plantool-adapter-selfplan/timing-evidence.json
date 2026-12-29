@@ -1,0 +1,733 @@
+{
+  "experiment": "V3 synthetic exact P1 self-plan interoperability fixture; no model run",
+  "baseTree": "bc799d0da9652c2a3aa97f50c0411385892a2d4e",
+  "P1Tree": "e21f22136be8bfb0b3b45316ca0fbf73a237b2ad",
+  "patchSHA256": "c5264e95cb4efe1c98bb8970a8ec9813cafd41350b160749ac9788da50f1851b",
+  "nativePin": {
+    "original": "a6bd5a7c725ff59e326faadb10dc6c69080b7303",
+    "fork": "fa63c3fe6742462ed931fc573c6b2f15c05e994d"
+  },
+  "checks": {
+    "sameInitialContract": true,
+    "nativeRepairTicketsPerArm": 2,
+    "sameRepairSemantics": true,
+    "originalRecordsUnchanged": true,
+    "noCompletedCriteria": true,
+    "nativeZeroWarningsAfterEveryCreate": true,
+    "invalidParentExtraStatusDuplicateAndLimitRejected": true
+  },
+  "nativeTelemetry": {
+    "original": [
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "next",
+          "--limit",
+          "1",
+          "--format",
+          "json"
+        ],
+        "wallMs": 173.429544,
+        "exitCode": 0,
+        "stdoutBytes": 485,
+        "stderrBytes": 0,
+        "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 146.28842500000002,
+        "exitCode": 0,
+        "stdoutBytes": 1319,
+        "stderrBytes": 0,
+        "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "context",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--budget",
+          "1048576",
+          "--format",
+          "json"
+        ],
+        "wallMs": 177.85184699999996,
+        "exitCode": 0,
+        "stdoutBytes": 5915,
+        "stderrBytes": 0,
+        "stdoutSha256": "0f374000932887fcf959fe4a95c711135ea71a326ddf9e8e8d59fc5f67429c26",
+        "rawFullBytes": 5914
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 86.63453899999999,
+        "exitCode": 0,
+        "stdoutBytes": 1319,
+        "stderrBytes": 0,
+        "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "list",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 101.45092000000001,
+        "exitCode": 0,
+        "stdoutBytes": 3,
+        "stderrBytes": 0,
+        "stdoutSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "create",
+          "--kind",
+          "task",
+          "--status",
+          "todo",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--title",
+          "<repair-text>",
+          "--description",
+          "<repair-text>",
+          "--why",
+          "Temporary technical repair proposed after a failed independent static micro-gate in this disposable benchmark; does not change frozen product acceptance.",
+          "--accept",
+          "Reproduce and resolve the failed independent static gate without changing frozen product acceptance.",
+          "--format",
+          "json"
+        ],
+        "wallMs": 143.32398400000002,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "8db7ac8cfa69fe3c2a5fc08e5bc37473f5cf4c8daf3e445c380041b616e14093"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-11ab-7782-b1c0-1dd4157d49a6",
+          "--format",
+          "json"
+        ],
+        "wallMs": 96.73867800000005,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "8db7ac8cfa69fe3c2a5fc08e5bc37473f5cf4c8daf3e445c380041b616e14093"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "validate"
+        ],
+        "wallMs": 117.82253700000001,
+        "exitCode": 0,
+        "stdoutBytes": 18,
+        "stderrBytes": 0,
+        "stdoutSha256": "24a45688474ce2598ab021f60218f7cd118e8f787d7a52c58d9941d9cfd7e177"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "check"
+        ],
+        "wallMs": 127.351359,
+        "exitCode": 0,
+        "stdoutBytes": 37,
+        "stderrBytes": 0,
+        "stdoutSha256": "3d198deea91710486effc2057212a4d084d8e78d5629873014bbc29456181d50"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "next",
+          "--limit",
+          "1",
+          "--format",
+          "json"
+        ],
+        "wallMs": 110.555834,
+        "exitCode": 0,
+        "stdoutBytes": 545,
+        "stderrBytes": 0,
+        "stdoutSha256": "b2d96a37ce218dbe170812e1e6ffc595a7224987a477d4782b197a0cbc9c9baa"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-11ab-7782-b1c0-1dd4157d49a6",
+          "--format",
+          "json"
+        ],
+        "wallMs": 109.393102,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "8db7ac8cfa69fe3c2a5fc08e5bc37473f5cf4c8daf3e445c380041b616e14093"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "context",
+          "01a2c3d1-11ab-7782-b1c0-1dd4157d49a6",
+          "--budget",
+          "1048576",
+          "--format",
+          "json"
+        ],
+        "wallMs": 140.315108,
+        "exitCode": 0,
+        "stdoutBytes": 4132,
+        "stderrBytes": 0,
+        "stdoutSha256": "c89bffcf9601804e6d758860a70c3b44fa8e56b3a4590b445be60f66bc227570",
+        "rawFullBytes": 4131
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 128.27693299999999,
+        "exitCode": 0,
+        "stdoutBytes": 1319,
+        "stderrBytes": 0,
+        "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "list",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 129.517886,
+        "exitCode": 0,
+        "stdoutBytes": 938,
+        "stderrBytes": 0,
+        "stdoutSha256": "9c8f12c8cf4b8fbab4197bfa78860743587ad7f0fa3bd1ceec3fa8e2aed6cf13"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "create",
+          "--kind",
+          "task",
+          "--status",
+          "todo",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--title",
+          "<repair-text>",
+          "--description",
+          "<repair-text>",
+          "--why",
+          "Temporary technical repair proposed after a failed independent static micro-gate in this disposable benchmark; does not change frozen product acceptance.",
+          "--accept",
+          "Reproduce and resolve the failed independent static gate without changing frozen product acceptance.",
+          "--format",
+          "json"
+        ],
+        "wallMs": 104.17110199999996,
+        "exitCode": 0,
+        "stdoutBytes": 897,
+        "stderrBytes": 0,
+        "stdoutSha256": "69a2960df2221e8151a8f5dee1f9a06d7261d1622b05f30dfd35fc517f4f144e"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-1755-72f9-af4a-d4cfc2ba8a20",
+          "--format",
+          "json"
+        ],
+        "wallMs": 101.57165499999996,
+        "exitCode": 0,
+        "stdoutBytes": 897,
+        "stderrBytes": 0,
+        "stdoutSha256": "69a2960df2221e8151a8f5dee1f9a06d7261d1622b05f30dfd35fc517f4f144e"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "validate"
+        ],
+        "wallMs": 131.55974399999997,
+        "exitCode": 0,
+        "stdoutBytes": 18,
+        "stderrBytes": 0,
+        "stdoutSha256": "24a45688474ce2598ab021f60218f7cd118e8f787d7a52c58d9941d9cfd7e177"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "check"
+        ],
+        "wallMs": 181.8463700000001,
+        "exitCode": 0,
+        "stdoutBytes": 37,
+        "stderrBytes": 0,
+        "stdoutSha256": "3d198deea91710486effc2057212a4d084d8e78d5629873014bbc29456181d50"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "next",
+          "--limit",
+          "1",
+          "--format",
+          "json"
+        ],
+        "wallMs": 111.350443,
+        "exitCode": 0,
+        "stdoutBytes": 545,
+        "stderrBytes": 0,
+        "stdoutSha256": "b2d96a37ce218dbe170812e1e6ffc595a7224987a477d4782b197a0cbc9c9baa"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-11ab-7782-b1c0-1dd4157d49a6",
+          "--format",
+          "json"
+        ],
+        "wallMs": 105.90380400000001,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "8db7ac8cfa69fe3c2a5fc08e5bc37473f5cf4c8daf3e445c380041b616e14093"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "original",
+        "command": [
+          "context",
+          "01a2c3d1-11ab-7782-b1c0-1dd4157d49a6",
+          "--budget",
+          "1048576",
+          "--format",
+          "json"
+        ],
+        "wallMs": 115.80234399999998,
+        "exitCode": 0,
+        "stdoutBytes": 4132,
+        "stderrBytes": 0,
+        "stdoutSha256": "c89bffcf9601804e6d758860a70c3b44fa8e56b3a4590b445be60f66bc227570",
+        "rawFullBytes": 4131
+      }
+    ],
+    "fork": [
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "next",
+          "--limit",
+          "1",
+          "--format",
+          "json"
+        ],
+        "wallMs": 159.848263,
+        "exitCode": 0,
+        "stdoutBytes": 485,
+        "stderrBytes": 0,
+        "stdoutSha256": "8d512baeaefff192259664bf67b775035ceef76a99c6a132c75f9491a0a6d5bf"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 142.00518799999998,
+        "exitCode": 0,
+        "stdoutBytes": 1319,
+        "stderrBytes": 0,
+        "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "context",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--budget",
+          "1048576",
+          "--format",
+          "json"
+        ],
+        "wallMs": 127.991917,
+        "exitCode": 0,
+        "stdoutBytes": 6150,
+        "stderrBytes": 0,
+        "stdoutSha256": "836cf203457910d816a361312fd45fabb6667f6c7fd35f5bcfbdf763e36fa7ae",
+        "rawFullBytes": 6149
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 77.94361,
+        "exitCode": 0,
+        "stdoutBytes": 1319,
+        "stderrBytes": 0,
+        "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "list",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 89.17551,
+        "exitCode": 0,
+        "stdoutBytes": 3,
+        "stderrBytes": 0,
+        "stdoutSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "create",
+          "--kind",
+          "task",
+          "--status",
+          "todo",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--title",
+          "<repair-text>",
+          "--description",
+          "<repair-text>",
+          "--why",
+          "Temporary technical repair proposed after a failed independent static micro-gate in this disposable benchmark; does not change frozen product acceptance.",
+          "--accept",
+          "Reproduce and resolve the failed independent static gate without changing frozen product acceptance.",
+          "--format",
+          "json"
+        ],
+        "wallMs": 94.229239,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "2b1b49a81e49ca776d2cb938404f652a0c7fc4fa69b136cabba56ad2406f26c1"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-1f03-7906-af52-36ca4b1a1a7c",
+          "--format",
+          "json"
+        ],
+        "wallMs": 77.89342500000004,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "2b1b49a81e49ca776d2cb938404f652a0c7fc4fa69b136cabba56ad2406f26c1"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "validate"
+        ],
+        "wallMs": 136.448753,
+        "exitCode": 0,
+        "stdoutBytes": 18,
+        "stderrBytes": 0,
+        "stdoutSha256": "24a45688474ce2598ab021f60218f7cd118e8f787d7a52c58d9941d9cfd7e177"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "check"
+        ],
+        "wallMs": 117.46050399999996,
+        "exitCode": 0,
+        "stdoutBytes": 37,
+        "stderrBytes": 0,
+        "stdoutSha256": "3d198deea91710486effc2057212a4d084d8e78d5629873014bbc29456181d50"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "next",
+          "--limit",
+          "1",
+          "--format",
+          "json"
+        ],
+        "wallMs": 118.283424,
+        "exitCode": 0,
+        "stdoutBytes": 545,
+        "stderrBytes": 0,
+        "stdoutSha256": "c7309a14ada1a8b45d722a3f5faada3805348bf3f09fed2c4b5afd5f1de7bf7e"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-1f03-7906-af52-36ca4b1a1a7c",
+          "--format",
+          "json"
+        ],
+        "wallMs": 80.404931,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "2b1b49a81e49ca776d2cb938404f652a0c7fc4fa69b136cabba56ad2406f26c1"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "context",
+          "01a2c3d1-1f03-7906-af52-36ca4b1a1a7c",
+          "--budget",
+          "1048576",
+          "--format",
+          "json"
+        ],
+        "wallMs": 125.47720699999999,
+        "exitCode": 0,
+        "stdoutBytes": 4367,
+        "stderrBytes": 0,
+        "stdoutSha256": "f3374ceb84a78f12ecec0b4dced791fad3313666587d4b3a9c1440071db5f22a",
+        "rawFullBytes": 4366
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 83.453726,
+        "exitCode": 0,
+        "stdoutBytes": 1319,
+        "stderrBytes": 0,
+        "stdoutSha256": "03977715902f8742ec82c2d2148fff04f08315633500e5b7deec3441e5cefede"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "list",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--format",
+          "json"
+        ],
+        "wallMs": 79.70739000000002,
+        "exitCode": 0,
+        "stdoutBytes": 938,
+        "stderrBytes": 0,
+        "stdoutSha256": "a694440138c04a03b1fe500bb8a9b98cb2f95ca00e8cf60b295302d270c1d3c4"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "create",
+          "--kind",
+          "task",
+          "--status",
+          "todo",
+          "--parent",
+          "01a2bf99-b5f4-7a24-ba7f-a2bbada5e038",
+          "--title",
+          "<repair-text>",
+          "--description",
+          "<repair-text>",
+          "--why",
+          "Temporary technical repair proposed after a failed independent static micro-gate in this disposable benchmark; does not change frozen product acceptance.",
+          "--accept",
+          "Reproduce and resolve the failed independent static gate without changing frozen product acceptance.",
+          "--format",
+          "json"
+        ],
+        "wallMs": 109.89195600000002,
+        "exitCode": 0,
+        "stdoutBytes": 897,
+        "stderrBytes": 0,
+        "stdoutSha256": "66d8d5f05bf1f0e61469ea98312a5d739780b896559b4c9762f2a373a0a4eaec"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-23fa-7308-a93a-c100624f209f",
+          "--format",
+          "json"
+        ],
+        "wallMs": 76.76920099999995,
+        "exitCode": 0,
+        "stdoutBytes": 897,
+        "stderrBytes": 0,
+        "stdoutSha256": "66d8d5f05bf1f0e61469ea98312a5d739780b896559b4c9762f2a373a0a4eaec"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "validate"
+        ],
+        "wallMs": 190.088322,
+        "exitCode": 0,
+        "stdoutBytes": 18,
+        "stderrBytes": 0,
+        "stdoutSha256": "24a45688474ce2598ab021f60218f7cd118e8f787d7a52c58d9941d9cfd7e177"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "check"
+        ],
+        "wallMs": 126.81361100000004,
+        "exitCode": 0,
+        "stdoutBytes": 37,
+        "stderrBytes": 0,
+        "stdoutSha256": "3d198deea91710486effc2057212a4d084d8e78d5629873014bbc29456181d50"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "next",
+          "--limit",
+          "1",
+          "--format",
+          "json"
+        ],
+        "wallMs": 110.98193800000001,
+        "exitCode": 0,
+        "stdoutBytes": 545,
+        "stderrBytes": 0,
+        "stdoutSha256": "c7309a14ada1a8b45d722a3f5faada3805348bf3f09fed2c4b5afd5f1de7bf7e"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "ticket",
+          "show",
+          "01a2c3d1-1f03-7906-af52-36ca4b1a1a7c",
+          "--format",
+          "json"
+        ],
+        "wallMs": 84.993648,
+        "exitCode": 0,
+        "stdoutBytes": 886,
+        "stderrBytes": 0,
+        "stdoutSha256": "2b1b49a81e49ca776d2cb938404f652a0c7fc4fa69b136cabba56ad2406f26c1"
+      },
+      {
+        "type": "native-plantool",
+        "arm": "fork",
+        "command": [
+          "context",
+          "01a2c3d1-1f03-7906-af52-36ca4b1a1a7c",
+          "--budget",
+          "1048576",
+          "--format",
+          "json"
+        ],
+        "wallMs": 127.47878300000002,
+        "exitCode": 0,
+        "stdoutBytes": 4367,
+        "stderrBytes": 0,
+        "stdoutSha256": "f3374ceb84a78f12ecec0b4dced791fad3313666587d4b3a9c1440071db5f22a",
+        "rawFullBytes": 4366
+      }
+    ]
+  }
+}

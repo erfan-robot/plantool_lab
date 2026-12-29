@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "experiment": "same frozen P1, selfplan-v3.1-strict, serial paired local comparison",
+  "baseline": {
+    "commit": "1184780bb404895e17f4d59502b58b40bd7b18ce",
+    "tree": "e21f22136be8bfb0b3b45316ca0fbf73a237b2ad",
+    "strictDiagnostics": 402,
+    "model": "Empero Qwen3.8 4B Distill Q4_K_M",
+    "context": 4096,
+    "seed": 1,
+    "temperature": 0,
+    "wallLimitMs": 240000
+  },
+  "runnerSha256": "a53c5b157cd1bacb8ed0175f1e78367b08623145d121d612d9412b57d8c224c5",
+  "arms": {
+    "original": {
+      "reason": "Accepted common static microstep; frozen root remains open",
+      "runnerVariant": "selfplan-v3.1-strict",
+      "acceptedCommonMicrosteps": 1,
+      "openRepairs": [],
+      "frozenRootStillOpen": "NEWEB-3",
+      "actions": 1,
+      "editAttempts": 1,
+      "editFailures": 0,
+      "timing": {
+        "modelMs": 7345,
+        "nativeToolMs": 508,
+        "reviewMs": 957,
+        "inspectMs": 0,
+        "resumeGapMs": 0,
+        "wallMs": 8882,
+        "scheduledWaitMs": 0,
+        "unattributedWallMs": 72
+      },
+      "fullMilestonesAccepted": 0,
+      "acceptedTree": "edae48707e9b974289f688e6542dfc3183b9d860",
+      "acceptedParent": "1184780bb404895e17f4d59502b58b40bd7b18ce",
+      "patchSha256": "bdec7a7c9b6bb8a199870662814d4459e08f50ec5e948604f23aad7e790336a0",
+      "independentRuntime": {
+        "strictDiagnostics": 351,
+        "strictPass": false,
+        "legacySmoke": "3/3",
+        "planUnchanged": true,
+        "worktreeClean": true
+      }
+    },
+    "fork": {
+      "reason": "Accepted common static microstep; frozen root remains open",
+      "runnerVariant": "selfplan-v3.1-strict",
+      "acceptedCommonMicrosteps": 1,
+      "openRepairs": [],
+      "frozenRootStillOpen": "NEWEB-3",
+      "actions": 1,
+      "editAttempts": 1,
+      "editFailures": 0,
+      "timing": {
+        "modelMs": 7336,
+        "nativeToolMs": 346,
+        "reviewMs": 937,
+        "inspectMs": 0,
+        "resumeGapMs": 0,
+        "wallMs": 8681,
+        "scheduledWaitMs": 0,
+        "unattributedWallMs": 62
+      },
+      "fullMilestonesAccepted": 0,
+      "acceptedTree": "edae48707e9b974289f688e6542dfc3183b9d860",
+      "acceptedParent": "1184780bb404895e17f4d59502b58b40bd7b18ce",
+      "patchSha256": "bdec7a7c9b6bb8a199870662814d4459e08f50ec5e948604f23aad7e790336a0",
+      "independentRuntime": {
+        "strictDiagnostics": 351,
+        "strictPass": false,
+        "legacySmoke": "3/3",
+        "planUnchanged": true,
+        "worktreeClean": true
+      }
+    }
+  },
+  "limitations": [
+    "Single matched pair; no statistically credible productivity advantage.",
+    "One static, type-only microstep, not whole milestone or overall strict pass. Legacy strict count 351 each; all 3 historical runtime smoke tests passed with no-check.",
+    "Real model selected edit on first action with discriminated JSON schema; repair path verified by fixture, not exercised by real model in this pair.",
+    "No arbitrary model-executable code or network; no production repository changes, no ticket closure. V3 attempt remains separate."
+  ]
+}
