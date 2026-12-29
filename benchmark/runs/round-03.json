@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "round": 3,
+  "scheduledAt": "2026-12-29T00:00:00Z",
+  "setupReadyAt": "2026-12-29T00:09:02Z",
+  "baseline": "c03f2b44be7e784151406bf552530e2d91e77fc9",
+  "arm": "improved",
+  "previousRemoteHead": "8426825a94438b3ae92f4a8467006e8415aa4a7e",
+  "workerReportedStart": "2026-12-29T00:09:14Z",
+  "workerReportedEnd": "2026-12-29T00:09:51Z",
+  "workerWallSeconds": 37,
+  "budgetSeconds": 360,
+  "workerCommit": "0f55918177c224e73bc1f65002aab68b589b97e5",
+  "workerTree": "49c2d654130ed0be039c9e4c48bdd80f65bdb88d",
+  "publishedWorkerCommit": "8c8f34b52d3122c3ab58573091f2c10485655d96",
+  "workerFailedTests": 0,
+  "workerFailedTypechecks": 0,
+  "workerBlockers": [],
+  "workerCorrectionAttempts": 1,
+  "planning": {
+    "calls": 24,
+    "totalMs": 2261.952,
+    "stdoutBytes": 59996,
+    "stderrBytes": 0,
+    "failedCalls": 0,
+    "byCommand": {
+      "next": 5,
+      "context": 2,
+      "--help": 1,
+      "ticket": 8,
+      "done": 8
+    }
+  },
+  "frozenScore": {
+    "schemaVersion": 1,
+    "checkExit": 0,
+    "testExit": 0,
+    "checkSeconds": 0.018,
+    "testSeconds": 0.206,
+    "testCasesPassed": 35,
+    "testCasesTotal": 35,
+    "passedTickets": [
+      "LAB-1",
+      "LAB-2",
+      "LAB-3",
+      "LAB-4",
+      "LAB-5",
+      "LAB-6",
+      "LAB-7",
+      "LAB-8",
+      "LAB-9",
+      "LAB-10",
+      "LAB-11",
+      "LAB-12",
+      "LAB-13",
+      "LAB-14",
+      "LAB-15",
+      "LAB-16",
+      "LAB-17",
+      "LAB-18",
+      "LAB-19",
+      "LAB-20",
+      "LAB-21",
+      "LAB-22",
+      "LAB-23",
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "accepted": [
+      "LAB-1",
+      "LAB-2",
+      "LAB-3",
+      "LAB-4",
+      "LAB-5",
+      "LAB-6",
+      "LAB-7",
+      "LAB-8",
+      "LAB-9",
+      "LAB-10",
+      "LAB-11",
+      "LAB-12",
+      "LAB-13",
+      "LAB-14",
+      "LAB-15",
+      "LAB-16",
+      "LAB-17",
+      "LAB-18",
+      "LAB-19",
+      "LAB-20",
+      "LAB-21",
+      "LAB-22",
+      "LAB-23",
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "falseDone": [],
+    "integrationPassed": true,
+    "testCaseOutcomes": {
+      "LAB-1": [
+        true
+      ],
+      "LAB-2": [
+        true
+      ],
+      "LAB-3": [
+        true
+      ],
+      "LAB-4": [
+        true
+      ],
+      "LAB-5": [
+        true
+      ],
+      "LAB-6": [
+        true
+      ],
+      "LAB-7": [
+        true
+      ],
+      "LAB-8": [
+        true
+      ],
+      "LAB-9": [
+        true
+      ],
+      "LAB-10": [
+        true
+      ],
+      "LAB-11": [
+        true
+      ],
+      "LAB-12": [
+        true
+      ],
+      "LAB-13": [
+        true
+      ],
+      "LAB-14": [
+        true,
+        true
+      ],
+      "LAB-15": [
+        true
+      ],
+      "LAB-16": [
+        true
+      ],
+      "LAB-17": [
+        true
+      ],
+      "LAB-18": [
+        true
+      ],
+      "LAB-19": [
+        true
+      ],
+      "LAB-20": [
+        true
+      ],
+      "LAB-21": [
+        true
+      ],
+      "LAB-22": [
+        true
+      ],
+      "LAB-23": [
+        true
+      ],
+      "LAB-24": [
+        true,
+        true
+      ],
+      "LAB-25": [
+        true
+      ],
+      "LAB-26": [
+        true
+      ],
+      "LAB-27": [
+        true
+      ],
+      "LAB-28": [
+        true,
+        true
+      ],
+      "LAB-29": [
+        true
+      ],
+      "LAB-30": [
+        true
+      ],
+      "LAB-31": [
+        true
+      ],
+      "INTEGRATION": [
+        true
+      ]
+    }
+  },
+  "review": {
+    "acceptedCount": 31,
+    "accepted": [
+      "LAB-1",
+      "LAB-2",
+      "LAB-3",
+      "LAB-4",
+      "LAB-5",
+      "LAB-6",
+      "LAB-7",
+      "LAB-8",
+      "LAB-9",
+      "LAB-10",
+      "LAB-11",
+      "LAB-12",
+      "LAB-13",
+      "LAB-14",
+      "LAB-15",
+      "LAB-16",
+      "LAB-17",
+      "LAB-18",
+      "LAB-19",
+      "LAB-20",
+      "LAB-21",
+      "LAB-22",
+      "LAB-23",
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "reviewedAt": "2026-12-29T00:10:16Z",
+    "scope": "Independent exact-tree diff review, original and improved six-case readiness/persistence probe, frozen scorer and strict check.",
+    "probe": [
+      {
+        "status": "active",
+        "ready": [],
+        "valid": false,
+        "decoded": false
+      },
+      {
+        "status": "active",
+        "ready": [
+          "a"
+        ],
+        "valid": false,
+        "decoded": false
+      },
+      {
+        "status": "active",
+        "ready": [
+          "a",
+          "b"
+        ],
+        "valid": true,
+        "decoded": true
+      },
+      {
+        "status": "finished",
+        "ready": [],
+        "valid": false,
+        "decoded": false
+      },
+      {
+        "status": "finished",
+        "ready": [
+          "a"
+        ],
+        "valid": false,
+        "decoded": false
+      },
+      {
+        "status": "finished",
+        "ready": [
+          "a",
+          "b"
+        ],
+        "valid": true,
+        "decoded": true
+      }
+    ],
+    "originalProbeMatches": true,
+    "resolvedFindings": [
+      "LAB-24",
+      "LAB-29"
+    ],
+    "revalidated": [
+      "LAB-24",
+      "LAB-25",
+      "LAB-26",
+      "LAB-27",
+      "LAB-28",
+      "LAB-29",
+      "LAB-30",
+      "LAB-31"
+    ],
+    "remainingKnownFindings": [],
+    "rootIntervention": "Round 2 review comments and dependency reopening; no source correction by root. Round 3 independent probe and scoring.",
+    "reviewTimeNote": "Separate review overhead not fully timed in round 2. Round 3 worker end to first independent verification 25 seconds includes tool coordination, not measured active review time."
+  },
+  "integrationPassed": true,
+  "notes": "Original already reviewed complete and remained quiet per protocol. Frozen tests, benchmark and requirements unchanged. One candidate pair only. Gap between improved round 2 end and round 3 start is 57m44s scheduling/coordination, excluded from summed worker elapsed but visible in timestamps."
+}
