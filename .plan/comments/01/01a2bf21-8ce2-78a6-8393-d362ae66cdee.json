@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "01a2bf21-8ce2-78a6-8393-d362ae66cdee",
+  "ticketId": "01a2be9d-b387-7b1c-9116-f3b369b99d53",
+  "body": "Round 03: reproduced invalid active/finished readiness; validateLobby now requires full confirmation; independent six-case probe and LAB-24 acceptance plus strict check passed",
+  "author": "Lab",
+  "createdAt": "2026-12-29T00:09:36.738Z"
+}

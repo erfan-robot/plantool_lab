@@ -24,6 +24,7 @@ export function validateLobby(lobby: Lobby): boolean { try {
       matches.add(m.id);
       const roster=[...m.teamA,...m.teamB];
       if (new Set(roster).size!==roster.length || roster.some(p=>playerMap.get(p)?.region!==m.region) || new Set(m.ready).size!==m.ready.length || m.ready.some((p:string)=>!roster.includes(p))) return false;
+      if ((m.status==="active" || m.status==="finished") && m.ready.length!==roster.length) return false;
       if (m.status==="finished" ? !["A","B","draw"].includes(m.winner ?? "") : m.winner!==undefined) return false;
       if (m.status==="ready" || m.status==="active") {
         if (roster.some(p=>busy.has(p))) return false;

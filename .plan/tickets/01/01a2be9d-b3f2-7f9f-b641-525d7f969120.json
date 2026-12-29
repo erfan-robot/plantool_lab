@@ -5,14 +5,14 @@
   "title": "Queue a party in the lobby",
   "kind": "task",
   "description": "Implement src/lobby.ts: queueParty(lobby: Lobby, partyId: string, now: number): Lobby\nAcceptance: Require existing party and no member in ready/active match; use createEntry and enqueue; immutable state.\nRun deno task test --filter=\"LAB-25:\"; full regression at round end. Preserve the frozen tests and API.",
-  "status": "todo",
+  "status": "done",
   "priority": "normal",
   "labels": [],
   "properties": {},
   "parentId": null,
   "createdBy": "Lab",
   "createdAt": "2026-12-28T21:45:35.986Z",
-  "updatedAt": "2026-12-28T23:13:47.076Z",
+  "updatedAt": "2026-12-29T00:09:41.445Z",
   "why": "Reusable deterministic multiplayer lobby; Queue a party in the lobby",
   "acceptance": [
     {
@@ -22,6 +22,7 @@
   ],
   "assignee": null,
   "outcome": {
-    "summary": "Strict typecheck and all completed ticket acceptance tests passed"
-  }
+    "summary": "Round 03: revalidated after LAB-24 correction; frozen ticket tests passed, including validation and persistence review probe"
+  },
+  "completedAt": "2026-12-29T00:09:41.445Z"
 }
